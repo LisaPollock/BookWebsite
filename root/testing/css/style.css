@@ -1,0 +1,585 @@
+body {
+	font: 15px/1.5 Arial, Helvatica, sans-serif;
+	padding: 0;
+	margin: 0;
+	background-color: #f4f4f4;
+}
+
+.container {
+	width: 80%;
+	margin: auto;
+	overflow: hidden;
+}
+
+.containertop {
+	min-width: auto;
+	max-width: auto;
+}
+
+ul {
+	margin: 0;
+	padding: 0;
+}
+
+/* Header */
+
+header {
+	background: #FFC283;
+	color: black;
+	padding-top: 15px;
+	min-height: 70px;
+	border-bottom: black 3px solid;
+	display: inline;
+}
+
+header a {
+	color: black;
+	text-decoration: none;
+	text-transform: uppercase;
+	font-size: 16px;
+}
+
+header li {
+	float: left;
+	display: inline;
+	padding: 0 20px 0 20px;
+}
+
+header img {
+	max-height: 40px;
+	display: inline;
+	vertical-align: sub;
+	float: left;
+	border: 2px;
+	border-style: solid;
+}
+
+header #branding {
+	float: left;
+	max-height: 30px;
+}
+
+header #branding h1 {
+	margin: 0;
+	display: inline;
+}
+
+header nav {
+	float: right;
+	margin-top: 10px;
+}
+
+header nav#left {
+	float: left;
+	margin-top: 0px;
+}
+
+header nav#left ul li a img {
+	margin-left: 50%;
+	margin-right: 50%;
+}
+
+.col-xs-12 {
+	text-align: center;
+
+}
+
+.col-md-8 {
+	text-align: center;
+
+}
+
+.col-sm-12 {
+	text-align: center;
+
+}
+
+header .highlight,
+header .current a {
+	color: #5390C7;
+	font-weight: bold;
+}
+
+header a:hover {
+	color: #5390C7;
+	font-weight: bold;
+}
+
+#logo {
+	height: 200px;
+	background-color: aquamarine;
+	text-align: center;
+}
+
+.flex-wrapper {
+	display: flex;
+	justify-content: space-between;
+}
+
+.flex-wrapper #newtitle {
+	height: 40px;
+	text-align: center;
+}
+
+.flex-item {
+	text-align: center;
+	flex-basis: 50%;
+	padding: 10px;
+	box-shadow: 0px 0px 6px 2px rgb(152 139 139 / 50%);
+}
+
+.flex-item .box {
+	max-width: 260px;
+	justify-content: center;
+	display: inline-block;
+	text-align: center;
+}
+
+.flex-item #newbooks {
+	height: 40px;
+}
+
+img {
+	max-width: 100%;
+}
+
+.container h2 {
+	display: inline-flex;
+	width: 30%;
+}
+
+.container h4 {
+	width: 60%;
+	display: inline-flex;
+}
+
+.container .align {
+	width: auto;
+}
+
+a {
+	color: black;
+}
+
+/* Showcase */
+
+#showcase {
+	min-height: 400px;
+	text-align: center;
+	color: #ffffff;
+	padding-top: 4px;
+	background-image: url(../images/books.jpg);
+}
+
+#showcase h1 {
+	margin-top: 100px;
+	font-size: 55px;
+	margin-bottom: 10px;
+}
+
+#showcase p {
+	font-size: 20px;
+}
+
+/* Carousel */
+
+#showcase #myCarousel {
+	width: 100%;
+	background-color: #5390C7;
+}
+
+#showcase #myCarousel #item {
+	min-height: 396px;
+	min-width: 255px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+#showcase #split {
+	display: inline-flex;
+
+}
+
+#showcase #video {
+	width: 30%;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+/* Newsletter */
+
+#newsletter {
+	padding: 15px;
+	color: #ffffff;
+	background: #353637;
+}
+
+#newsletter form {
+	float: right;
+	margin-top: 15px;
+}
+
+#newsletter input[type="email"] {
+	padding: 4px;
+	height: 25px;
+	width: 250px;
+}
+
+.button_1 {
+	height: 38px;
+	background: #cccccc;
+	border: 0;
+	padding-left: 20px;
+	padding-right: 20px;
+	color: #353637;
+}
+
+#boxes .box {
+	float: left;
+	text-align: center;
+	width: 30%;
+	padding: 10px;
+	align-content: center;
+}
+
+#boxes #author {
+	width: 260px;
+	border-left: 2px;
+	border-bottom: 2px;
+	border-top: 2px;
+	border-right: 2px;
+	border-style: solid;
+}
+
+#boxes .authortitle {
+	text-align: center;
+	width: 30%;
+}
+
+#boxes .box .shrink {
+	max-width: 181px;
+	max-height: 278px;
+	min-width: 181px;
+	min-height: 278px;
+}
+
+footer {
+	padding: 20px;
+	color: #ffffff;
+	background-color: black;
+	text-align: center;
+	overflow: hidden;
+}
+
+footer p {
+	overflow: hidden;
+}
+
+#divider {
+
+	background-color: black;
+	height: 4px;
+}
+
+article .dark .table {
+	margin-bottom: 0px;
+	background-color: white;
+	border: black 2px solid;
+}
+
+table,
+th,
+td {
+	border: 1px solid black;
+	padding: 10px;
+}
+
+table {
+	width: 100%;
+	margin-bottom: 0px;
+}
+
+.contactauto {
+	width: 100%;
+	height: 300px;
+	margin-bottom: 10px;
+	margin-top: 10px;
+}
+
+.contactaddress {
+	text-align: center;
+	font-size: 20px;
+	margin-bottom: 10px;
+	margin-top: 10px;
+}
+
+.books a {
+	color: black;
+	font-size: 16px;
+
+}
+
+.books #box {
+	text-align: center;
+	background-color: #5390C7;
+	font-size: 16px;
+}
+
+.books #box #cost {
+	float: right;
+	padding-right: 10px;
+}
+
+.books #box #order {
+	float: left;
+	padding-left: 20px;
+}
+
+.books img {
+	width: 181px;
+	height: 278px;
+}
+
+#bookbackground {
+	background-color: #5390C7;
+	padding-left: 0px;
+	padding-right: 0px;
+}
+
+#artistbackground {
+	background-color: antiquewhite;
+}
+
+#productbackground {
+	background-color: #5390C7;
+}
+
+li {
+	list-style: none;
+}
+
+article p {
+	background-color: white;
+	border-left: 2px;
+	border-right-width: 2px;
+	border-right-style: solid;
+	border-left-style: solid;
+	border-left-width: 2px;
+	border-top-width: 2px;
+	border-top-style: solid;
+	border-bottom-width: 2px;
+	border-bottom-style: solid;
+	padding-top: 4px;
+	padding-left: 4px;
+	padding-bottom: 4px;
+	padding-right: 4px;
+}
+
+article h2 {
+	background-color: white;
+	border-left: 2px;
+	border-right-width: 2px;
+	border-right-style: solid;
+	border-left-style: solid;
+	border-left-width: 2px;
+	border-top-width: 2px;
+	border-top-style: solid;
+	border-bottom-width: 2px;
+	border-bottom-style: solid;
+	padding-top: 4px;
+	padding-left: 4px;
+	padding-bottom: 4px;
+	padding-right: 4px;
+}
+
+article h1 {
+	background-color: white;
+	border-left: 2px;
+	border-right-width: 2px;
+	border-right-style: solid;
+	border-left-style: solid;
+	border-left-width: 2px;
+	border-top-width: 2px;
+	border-top-style: solid;
+	border-bottom-width: 2px;
+	border-bottom-style: solid;
+	padding-top: 4px;
+	padding-left: 4px;
+	padding-bottom: 4px;
+	padding-right: 4px;
+}
+
+section #orderbackground {
+	background-color: #5390C7;
+}
+
+section #orderbackground #orderform {
+	width: 80%;
+	overflow: hidden;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+section #contact {
+	width: 60%;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+section.main {
+	background-color: #5390C7;
+}
+
+section #contactback {
+	background-color: #5390C7;
+}
+
+#myUL {
+	background-color: #5390C7
+}
+
+#booksheight {
+	min-height: 550px;
+	background-color: #5390C7;
+}
+
+#myUL a {
+	color: black;
+}
+
+#adminfeatures {
+	background-color: #5390C7;
+}
+
+#adminfeatures #centerform {
+	width: 80%;
+	overflow: hidden;
+	margin-left: auto;
+	margin-right: auto;
+	height: 546px;
+	text-align: center;
+}
+
+section #contactback #contact {
+	width: 60%;
+	margin-left: auto;
+	margin-right: auto;
+
+}
+
+section #contactback #contact #block {
+	background-color: white;
+}
+
+section #contactback #contact #height {
+	height: 300px;
+	background-color: white;
+	margin-bottom: 10px;
+	margin-top: 10px;
+}
+
+
+
+
+
+.dropbtn {
+	background-color: #4CAF50;
+	color: white;
+	padding: 16px;
+	font-size: 16px;
+	border: none;
+	cursor: pointer;
+}
+
+.dropdown {
+	position: relative;
+	display: inline-block;
+}
+
+.dropdown-content {
+	display: none;
+	position: absolute;
+	background-color: #f9f9f9;
+	min-width: 160px;
+	box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+	z-index: 1;
+}
+
+.dropdown-content a {
+	color: black;
+	padding: 12px 16px;
+	text-decoration: none;
+	display: block;
+}
+
+.dropdown-content a:hover {
+	background-color: #f1f1f1
+}
+
+.dropdown:hover .dropdown-content {
+	display: block;
+}
+
+.dropdown:hover .dropbtn {
+	background-color: #3e8e41;
+}
+
+@media(max-width: 991px) {
+
+	header #branding,
+	header nav,
+	header nav li,
+	#newsletter h1,
+	#newsletter form,
+	#boxes .box,
+	.flex-wrapper,
+	.contact {
+		float: none;
+		text-align: center;
+		width: 100%;
+	}
+
+	#showcase h1 {
+		margin-top: 40px;
+	}
+
+	#newsletter button {
+		display: block;
+		width: 100%;
+	}
+
+	#newsletter form input[type="email"] {
+		width: 100%;
+		margin-bottom: 5px;
+	}
+
+	#divider {
+
+		background-color: black;
+		height: 4px;
+	}
+
+	table,
+	th,
+	td {
+		border: 2px solid black;
+	}
+
+	table {
+		width: 100%;
+		margin-bottom: 0px;
+	}
+
+	#button {
+		width: 100%
+	}
+}
+
+@media(max-width:700px) {
+
+	.contactauto {
+		width: 100%;
+		height: 300px;
+	}
+
+}

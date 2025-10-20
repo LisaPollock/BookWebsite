@@ -1,0 +1,1915 @@
+2020-09-02 12:49:08 2976 [Note] Plugin 'FEDERATED' is disabled.
+2020-09-02 12:49:09 2976 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-09-02 12:49:09 2976 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-09-02 12:49:09 2976 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-09-02 12:49:09 2976 [Note] InnoDB: Not using CPU crc32 instructions
+2020-09-02 12:49:09 2976 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-09-02 12:49:09 2976 [Note] InnoDB: Completed initialization of buffer pool
+2020-09-02 12:49:10 2976 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-09-02 12:49:10 2976 [Note] InnoDB: The log sequence numbers 1626134 and 1626134 in ibdata files do not match the log sequence number 1649098 in the ib_logfiles!
+2020-09-02 12:49:10 2976 [Note] InnoDB: Database was not shutdown normally!
+2020-09-02 12:49:10 2976 [Note] InnoDB: Starting crash recovery.
+2020-09-02 12:49:10 2976 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-09-02 12:49:10 2976 [Note] InnoDB: Restoring possible half-written data pages 
+2020-09-02 12:49:10 2976 [Note] InnoDB: from the doublewrite buffer...
+2020-09-02 12:49:12 2976 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-09-02 12:49:12 2976 [Note] InnoDB: Waiting for purge to start
+2020-09-02 12:49:12 2976 [Note] InnoDB: 5.6.13 started; log sequence number 1649098
+2020-09-02 12:49:12 2976 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-09-02 12:49:12 2976 [Note] IPv6 is available.
+2020-09-02 12:49:12 2976 [Note]   - '::' resolves to '::';
+2020-09-02 12:49:12 2976 [Note] Server socket created on IP: '::'.
+2020-09-02 12:49:24 2976 [Note] Event Scheduler: Loaded 0 events
+2020-09-02 12:49:26 2976 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: ready for connections.
+Version: '5.6.13'  socket: ''  port: 3307  MySQL Community Server (GPL)
+2020-09-02 13:28:16 3500 [Note] Plugin 'FEDERATED' is disabled.
+2020-09-02 13:28:16 3500 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-09-02 13:28:16 3500 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-09-02 13:28:16 3500 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-09-02 13:28:16 3500 [Note] InnoDB: Not using CPU crc32 instructions
+2020-09-02 13:28:16 3500 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-09-02 13:28:16 3500 [Note] InnoDB: Completed initialization of buffer pool
+2020-09-02 13:28:16 3500 [ERROR] InnoDB: D:\USBWebserver v8.6\mysql\data\ibdata1 can't be opened in read-write mode
+2020-09-02 13:28:16 3500 [ERROR] InnoDB: The system tablespace must be writable!
+2020-09-02 13:28:16 3500 [ERROR] Plugin 'InnoDB' init function returned error.
+2020-09-02 13:28:16 3500 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2020-09-02 13:28:16 3500 [ERROR] Unknown/unsupported storage engine: InnoDB
+2020-09-02 13:28:16 3500 [ERROR] Aborting
+
+2020-09-02 13:28:16 3500 [Note] Binlog end
+2020-09-02 13:28:16 3500 [Note] Shutting down plugin 'partition'
+2020-09-02 13:28:16 3500 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-09-02 13:28:16 3500 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-09-02 13:28:16 3500 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-09-02 13:28:16 3500 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-09-02 13:28:16 3500 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-09-02 13:28:16 3500 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-09-02 13:28:16 3500 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-09-02 13:28:16 3500 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-09-02 13:28:16 3500 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-09-02 13:28:16 3500 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-09-02 13:28:16 3500 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-09-02 13:28:16 3500 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-09-02 13:28:16 3500 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'INNODB_CMP'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'INNODB_TRX'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'BLACKHOLE'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'ARCHIVE'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'MyISAM'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'MEMORY'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'CSV'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'sha256_password'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'mysql_old_password'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'mysql_native_password'
+2020-09-02 13:28:17 3500 [Note] Shutting down plugin 'binlog'
+2020-09-02 13:28:17 3500 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-09-02 13:58:04 18500 [Note] Plugin 'FEDERATED' is disabled.
+2020-09-02 13:58:04 18500 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-09-02 13:58:04 18500 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-09-02 13:58:04 18500 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-09-02 13:58:04 18500 [Note] InnoDB: Not using CPU crc32 instructions
+2020-09-02 13:58:04 18500 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-09-02 13:58:04 18500 [Note] InnoDB: Completed initialization of buffer pool
+2020-09-02 13:58:04 18500 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-09-02 13:58:04 18500 [Note] InnoDB: The log sequence numbers 1626134 and 1626134 in ibdata files do not match the log sequence number 1649108 in the ib_logfiles!
+2020-09-02 13:58:04 18500 [Note] InnoDB: Database was not shutdown normally!
+2020-09-02 13:58:04 18500 [Note] InnoDB: Starting crash recovery.
+2020-09-02 13:58:04 18500 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-09-02 13:58:04 18500 [Note] InnoDB: Restoring possible half-written data pages 
+2020-09-02 13:58:04 18500 [Note] InnoDB: from the doublewrite buffer...
+2020-09-02 13:58:04 18500 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-09-02 13:58:04 18500 [Note] InnoDB: Waiting for purge to start
+2020-09-02 13:58:04 18500 [Note] InnoDB: 5.6.13 started; log sequence number 1649108
+2020-09-02 13:58:04 18500 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-09-02 13:58:04 18500 [Note] IPv6 is available.
+2020-09-02 13:58:04 18500 [Note]   - '::' resolves to '::';
+2020-09-02 13:58:04 18500 [Note] Server socket created on IP: '::'.
+2020-09-02 13:58:04 18500 [Note] Event Scheduler: Loaded 0 events
+2020-09-02 13:58:04 18500 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: ready for connections.
+Version: '5.6.13'  socket: ''  port: 3307  MySQL Community Server (GPL)
+2020-09-02 14:54:49 26380 [Note] Plugin 'FEDERATED' is disabled.
+2020-09-02 14:54:49 26380 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-09-02 14:54:49 26380 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-09-02 14:54:49 26380 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-09-02 14:54:49 26380 [Note] InnoDB: Not using CPU crc32 instructions
+2020-09-02 14:54:49 26380 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-09-02 14:54:49 26380 [Note] InnoDB: Completed initialization of buffer pool
+2020-09-02 14:54:49 26380 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-09-02 14:54:49 26380 [Note] InnoDB: The log sequence numbers 1626134 and 1626134 in ibdata files do not match the log sequence number 1677512 in the ib_logfiles!
+2020-09-02 14:54:49 26380 [Note] InnoDB: Database was not shutdown normally!
+2020-09-02 14:54:49 26380 [Note] InnoDB: Starting crash recovery.
+2020-09-02 14:54:49 26380 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-09-02 14:54:49 26380 [Note] InnoDB: Restoring possible half-written data pages 
+2020-09-02 14:54:49 26380 [Note] InnoDB: from the doublewrite buffer...
+2020-09-02 14:54:50 26380 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-09-02 14:54:50 26380 [Note] InnoDB: Waiting for purge to start
+2020-09-02 14:54:50 26380 [Note] InnoDB: 5.6.13 started; log sequence number 1677512
+2020-09-02 14:54:50 26380 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-09-02 14:54:50 26380 [Note] IPv6 is available.
+2020-09-02 14:54:50 26380 [Note]   - '::' resolves to '::';
+2020-09-02 14:54:50 26380 [Note] Server socket created on IP: '::'.
+2020-09-02 14:54:50 26380 [Note] Event Scheduler: Loaded 0 events
+2020-09-02 14:54:50 26380 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: ready for connections.
+Version: '5.6.13'  socket: ''  port: 3307  MySQL Community Server (GPL)
+2020-09-15 15:06:13 19676 [Note] Plugin 'FEDERATED' is disabled.
+2020-09-15 15:06:13 19676 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-09-15 15:06:13 19676 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-09-15 15:06:13 19676 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-09-15 15:06:13 19676 [Note] InnoDB: Not using CPU crc32 instructions
+2020-09-15 15:06:13 19676 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-09-15 15:06:14 19676 [Note] InnoDB: Completed initialization of buffer pool
+2020-09-15 15:06:14 19676 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-09-15 15:06:14 19676 [Note] InnoDB: The log sequence numbers 1626134 and 1626134 in ibdata files do not match the log sequence number 1677522 in the ib_logfiles!
+2020-09-15 15:06:14 19676 [Note] InnoDB: Database was not shutdown normally!
+2020-09-15 15:06:14 19676 [Note] InnoDB: Starting crash recovery.
+2020-09-15 15:06:14 19676 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-09-15 15:06:18 19676 [Note] InnoDB: Restoring possible half-written data pages 
+2020-09-15 15:06:18 19676 [Note] InnoDB: from the doublewrite buffer...
+2020-09-15 15:06:22 19676 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-09-15 15:06:22 19676 [Note] InnoDB: Waiting for purge to start
+2020-09-15 15:06:22 19676 [Note] InnoDB: 5.6.13 started; log sequence number 1677522
+2020-09-15 15:06:22 19676 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-09-15 15:06:22 19676 [Note] IPv6 is available.
+2020-09-15 15:06:22 19676 [Note]   - '::' resolves to '::';
+2020-09-15 15:06:22 19676 [Note] Server socket created on IP: '::'.
+2020-09-15 15:06:26 19676 [Note] Event Scheduler: Loaded 0 events
+2020-09-15 15:06:26 19676 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: ready for connections.
+Version: '5.6.13'  socket: ''  port: 3307  MySQL Community Server (GPL)
+2020-09-15 15:09:47 20312 [Note] Plugin 'FEDERATED' is disabled.
+2020-09-15 15:09:47 20312 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-09-15 15:09:47 20312 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-09-15 15:09:47 20312 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-09-15 15:09:47 20312 [Note] InnoDB: Not using CPU crc32 instructions
+2020-09-15 15:09:47 20312 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-09-15 15:09:47 20312 [Note] InnoDB: Completed initialization of buffer pool
+2020-09-15 15:09:47 20312 [ERROR] InnoDB: D:\USBWebserver v8.6\mysql\data\ibdata1 can't be opened in read-write mode
+2020-09-15 15:09:47 20312 [ERROR] InnoDB: The system tablespace must be writable!
+2020-09-15 15:09:47 20312 [ERROR] Plugin 'InnoDB' init function returned error.
+2020-09-15 15:09:47 20312 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2020-09-15 15:09:47 20312 [ERROR] Unknown/unsupported storage engine: InnoDB
+2020-09-15 15:09:48 20312 [ERROR] Aborting
+
+2020-09-15 15:09:48 20312 [Note] Binlog end
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'partition'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_CMP'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'INNODB_TRX'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'BLACKHOLE'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'ARCHIVE'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'MyISAM'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'MEMORY'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'CSV'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'sha256_password'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'mysql_old_password'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'mysql_native_password'
+2020-09-15 15:09:48 20312 [Note] Shutting down plugin 'binlog'
+2020-09-15 15:09:48 20312 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-10-12 19:57:05 19156 [Note] Plugin 'FEDERATED' is disabled.
+2020-10-12 19:57:05 19156 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-10-12 19:57:05 19156 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-10-12 19:57:05 19156 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-10-12 19:57:05 19156 [Note] InnoDB: Not using CPU crc32 instructions
+2020-10-12 19:57:05 19156 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-10-12 19:57:05 19156 [Note] InnoDB: Completed initialization of buffer pool
+2020-10-12 19:57:05 19156 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-10-12 19:57:05 19156 [Note] InnoDB: The log sequence numbers 1626134 and 1626134 in ibdata files do not match the log sequence number 1677532 in the ib_logfiles!
+2020-10-12 19:57:05 19156 [Note] InnoDB: Database was not shutdown normally!
+2020-10-12 19:57:05 19156 [Note] InnoDB: Starting crash recovery.
+2020-10-12 19:57:05 19156 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-10-12 19:57:06 19156 [Note] InnoDB: Restoring possible half-written data pages 
+2020-10-12 19:57:06 19156 [Note] InnoDB: from the doublewrite buffer...
+2020-10-12 19:57:10 19156 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-10-12 19:57:11 19156 [Note] InnoDB: Waiting for purge to start
+2020-10-12 19:57:11 19156 [Note] InnoDB: 5.6.13 started; log sequence number 1677532
+2020-10-12 19:57:11 19156 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-10-12 19:57:11 19156 [Note] IPv6 is available.
+2020-10-12 19:57:11 19156 [Note]   - '::' resolves to '::';
+2020-10-12 19:57:11 19156 [Note] Server socket created on IP: '::'.
+2020-10-18 14:36:22 21060 [Note] Plugin 'FEDERATED' is disabled.
+2020-10-18 14:36:22 21060 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-10-18 14:36:22 21060 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-10-18 14:36:22 21060 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-10-18 14:36:22 21060 [Note] InnoDB: Not using CPU crc32 instructions
+2020-10-18 14:36:22 21060 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-10-18 14:36:22 21060 [Note] InnoDB: Completed initialization of buffer pool
+2020-10-18 14:36:22 21060 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-10-18 14:36:22 21060 [Note] InnoDB: The log sequence numbers 1626134 and 1626134 in ibdata files do not match the log sequence number 1677542 in the ib_logfiles!
+2020-10-18 14:36:22 21060 [Note] InnoDB: Database was not shutdown normally!
+2020-10-18 14:36:22 21060 [Note] InnoDB: Starting crash recovery.
+2020-10-18 14:36:22 21060 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-10-18 14:36:23 21060 [Note] InnoDB: Restoring possible half-written data pages 
+2020-10-18 14:36:23 21060 [Note] InnoDB: from the doublewrite buffer...
+2020-10-18 14:36:24 21060 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-10-18 14:36:25 21060 [Note] InnoDB: Waiting for purge to start
+2020-10-18 14:36:25 21060 [Note] InnoDB: 5.6.13 started; log sequence number 1677542
+2020-10-18 14:36:25 21060 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-10-18 14:36:25 21060 [Note] IPv6 is available.
+2020-10-18 14:36:25 21060 [Note]   - '::' resolves to '::';
+2020-10-18 14:36:25 21060 [Note] Server socket created on IP: '::'.
+2020-10-18 14:54:16 9360 [Note] Plugin 'FEDERATED' is disabled.
+2020-10-18 14:54:16 9360 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-10-18 14:54:16 9360 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-10-18 14:54:16 9360 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-10-18 14:54:16 9360 [Note] InnoDB: Not using CPU crc32 instructions
+2020-10-18 14:54:16 9360 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-10-18 14:54:16 9360 [Note] InnoDB: Completed initialization of buffer pool
+2020-10-18 14:54:16 9360 [ERROR] InnoDB: D:\USBWebserver v8.6\mysql\data\ibdata1 can't be opened in read-write mode
+2020-10-18 14:54:16 9360 [ERROR] InnoDB: The system tablespace must be writable!
+2020-10-18 14:54:16 9360 [ERROR] Plugin 'InnoDB' init function returned error.
+2020-10-18 14:54:16 9360 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2020-10-18 14:54:16 9360 [ERROR] Unknown/unsupported storage engine: InnoDB
+2020-10-18 14:54:16 9360 [ERROR] Aborting
+
+2020-10-18 14:54:16 9360 [Note] Binlog end
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'partition'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_CMP'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'INNODB_TRX'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'BLACKHOLE'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'ARCHIVE'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'MyISAM'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'MEMORY'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'CSV'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'sha256_password'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'mysql_old_password'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'mysql_native_password'
+2020-10-18 14:54:16 9360 [Note] Shutting down plugin 'binlog'
+2020-10-18 14:54:16 9360 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-10-18 14:54:49 13712 [Note] Plugin 'FEDERATED' is disabled.
+2020-10-18 14:54:49 13712 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-10-18 14:54:49 13712 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-10-18 14:54:49 13712 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-10-18 14:54:49 13712 [Note] InnoDB: Not using CPU crc32 instructions
+2020-10-18 14:54:49 13712 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-10-18 14:54:49 13712 [Note] InnoDB: Completed initialization of buffer pool
+2020-10-18 14:54:49 13712 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-10-18 14:54:49 13712 [Note] InnoDB: The log sequence numbers 1626134 and 1626134 in ibdata files do not match the log sequence number 1677552 in the ib_logfiles!
+2020-10-18 14:54:49 13712 [Note] InnoDB: Database was not shutdown normally!
+2020-10-18 14:54:49 13712 [Note] InnoDB: Starting crash recovery.
+2020-10-18 14:54:49 13712 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-10-18 14:54:49 13712 [Note] InnoDB: Restoring possible half-written data pages 
+2020-10-18 14:54:49 13712 [Note] InnoDB: from the doublewrite buffer...
+2020-10-18 14:54:50 13712 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-10-18 14:54:50 13712 [Note] InnoDB: Waiting for purge to start
+2020-10-18 14:54:50 13712 [Note] InnoDB: 5.6.13 started; log sequence number 1677552
+2020-10-18 14:54:50 13712 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-10-18 14:54:50 13712 [Note] IPv6 is available.
+2020-10-18 14:54:50 13712 [Note]   - '::' resolves to '::';
+2020-10-18 14:54:50 13712 [Note] Server socket created on IP: '::'.
+2020-10-18 14:54:51 13712 [Note] Event Scheduler: Loaded 0 events
+2020-10-18 14:54:51 13712 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: ready for connections.
+Version: '5.6.13'  socket: ''  port: 3307  MySQL Community Server (GPL)
+2020-10-18 16:05:49 12572 [Note] Plugin 'FEDERATED' is disabled.
+2020-10-18 16:05:49 12572 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-10-18 16:05:49 12572 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-10-18 16:05:49 12572 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-10-18 16:05:49 12572 [Note] InnoDB: Not using CPU crc32 instructions
+2020-10-18 16:05:50 12572 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-10-18 16:05:50 12572 [Note] InnoDB: Completed initialization of buffer pool
+2020-10-18 16:05:50 12572 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-10-18 16:05:50 12572 [Note] InnoDB: The log sequence numbers 1626134 and 1626134 in ibdata files do not match the log sequence number 1677562 in the ib_logfiles!
+2020-10-18 16:05:50 12572 [Note] InnoDB: Database was not shutdown normally!
+2020-10-18 16:05:50 12572 [Note] InnoDB: Starting crash recovery.
+2020-10-18 16:05:50 12572 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-10-18 16:05:50 12572 [Note] InnoDB: Restoring possible half-written data pages 
+2020-10-18 16:05:50 12572 [Note] InnoDB: from the doublewrite buffer...
+2020-10-18 16:05:51 12572 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-10-18 16:05:51 12572 [Note] InnoDB: Waiting for purge to start
+2020-10-18 16:05:51 12572 [Note] InnoDB: 5.6.13 started; log sequence number 1677562
+2020-10-18 16:05:51 12572 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-10-18 16:05:51 12572 [Note] IPv6 is available.
+2020-10-18 16:05:51 12572 [Note]   - '::' resolves to '::';
+2020-10-18 16:05:51 12572 [Note] Server socket created on IP: '::'.
+2020-10-18 16:34:27 22372 [Note] Plugin 'FEDERATED' is disabled.
+2020-10-18 16:34:27 22372 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-10-18 16:34:27 22372 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-10-18 16:34:27 22372 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-10-18 16:34:27 22372 [Note] InnoDB: Not using CPU crc32 instructions
+2020-10-18 16:34:27 22372 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-10-18 16:34:27 22372 [Note] InnoDB: Completed initialization of buffer pool
+2020-10-18 16:34:27 22372 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-10-18 16:34:27 22372 [Note] InnoDB: The log sequence numbers 1626134 and 1626134 in ibdata files do not match the log sequence number 1677572 in the ib_logfiles!
+2020-10-18 16:34:27 22372 [Note] InnoDB: Database was not shutdown normally!
+2020-10-18 16:34:27 22372 [Note] InnoDB: Starting crash recovery.
+2020-10-18 16:34:27 22372 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-10-18 16:34:28 22372 [Note] InnoDB: Restoring possible half-written data pages 
+2020-10-18 16:34:28 22372 [Note] InnoDB: from the doublewrite buffer...
+2020-10-18 16:34:28 22372 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-10-18 16:34:28 22372 [Note] InnoDB: Waiting for purge to start
+2020-10-18 16:34:28 22372 [Note] InnoDB: 5.6.13 started; log sequence number 1677572
+2020-10-18 16:34:28 22372 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-10-18 16:34:28 22372 [Note] IPv6 is available.
+2020-10-18 16:34:28 22372 [Note]   - '::' resolves to '::';
+2020-10-18 16:34:28 22372 [Note] Server socket created on IP: '::'.
+2020-10-18 16:38:16 20700 [Note] Plugin 'FEDERATED' is disabled.
+2020-10-18 16:38:16 20700 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-10-18 16:38:16 20700 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-10-18 16:38:16 20700 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-10-18 16:38:16 20700 [Note] InnoDB: Not using CPU crc32 instructions
+2020-10-18 16:38:16 20700 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-10-18 16:38:16 20700 [Note] InnoDB: Completed initialization of buffer pool
+2020-10-18 16:38:16 20700 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-10-18 16:38:16 20700 [Note] InnoDB: The log sequence numbers 1626134 and 1626134 in ibdata files do not match the log sequence number 1677582 in the ib_logfiles!
+2020-10-18 16:38:16 20700 [Note] InnoDB: Database was not shutdown normally!
+2020-10-18 16:38:16 20700 [Note] InnoDB: Starting crash recovery.
+2020-10-18 16:38:16 20700 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-10-18 16:38:16 20700 [Note] InnoDB: Restoring possible half-written data pages 
+2020-10-18 16:38:16 20700 [Note] InnoDB: from the doublewrite buffer...
+2020-10-18 16:38:18 20700 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-10-18 16:38:18 20700 [Note] InnoDB: Waiting for purge to start
+2020-10-18 16:38:18 20700 [Note] InnoDB: 5.6.13 started; log sequence number 1677582
+2020-10-18 16:38:18 20700 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-10-18 16:38:18 20700 [Note] IPv6 is available.
+2020-10-18 16:38:18 20700 [Note]   - '::' resolves to '::';
+2020-10-18 16:38:18 20700 [Note] Server socket created on IP: '::'.
+22020-10-26 22:25:08 19260 [Note] Plugin 'FEDERATED' is disabled.
+2020-10-26 22:25:08 19260 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-10-26 22:25:08 19260 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-10-26 22:25:08 19260 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-10-26 22:25:08 19260 [Note] InnoDB: Not using CPU crc32 instructions
+2020-10-26 22:25:08 19260 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-10-26 22:25:08 19260 [Note] InnoDB: Completed initialization of buffer pool
+2020-10-26 22:25:08 19260 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-10-26 22:25:08 19260 [Note] InnoDB: The log sequence numbers 1626134 and 1626134 in ibdata files do not match the log sequence number 1677592 in the ib_logfiles!
+2020-10-26 22:25:08 19260 [Note] InnoDB: Database was not shutdown normally!
+2020-10-26 22:25:08 19260 [Note] InnoDB: Starting crash recovery.
+2020-10-26 22:25:08 19260 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-10-26 22:25:09 19260 [Note] InnoDB: Restoring possible half-written data pages 
+2020-10-26 22:25:09 19260 [Note] InnoDB: from the doublewrite buffer...
+2020-10-26 22:25:11 19260 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-10-26 22:25:11 19260 [Note] InnoDB: Waiting for purge to start
+2020-10-26 22:25:11 19260 [Note] InnoDB: 5.6.13 started; log sequence number 1677592
+2020-10-26 22:25:11 19260 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-10-26 22:25:11 19260 [Note] IPv6 is available.
+2020-10-26 22:25:11 19260 [Note]   - '::' resolves to '::';
+2020-10-26 22:25:11 19260 [Note] Server socket created on IP: '::'.
+2020-10-26 22:27:11 5280 [Note] Plugin 'FEDERATED' is disabled.
+2020-10-26 22:27:11 5280 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-10-26 22:27:11 5280 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-10-26 22:27:11 5280 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-10-26 22:27:11 5280 [Note] InnoDB: Not using CPU crc32 instructions
+2020-10-26 22:27:11 5280 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-10-26 22:27:11 5280 [Note] InnoDB: Completed initialization of buffer pool
+2020-10-26 22:27:11 5280 [ERROR] InnoDB: D:\USBWebserver v8.6\mysql\data\ibdata1 can't be opened in read-write mode
+2020-10-26 22:27:11 5280 [ERROR] InnoDB: The system tablespace must be writable!
+2020-10-26 22:27:11 5280 [ERROR] Plugin 'InnoDB' init function returned error.
+2020-10-26 22:27:11 5280 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2020-10-26 22:27:11 5280 [ERROR] Unknown/unsupported storage engine: InnoDB
+2020-10-26 22:27:11 5280 [ERROR] Aborting
+
+2020-10-26 22:27:11 5280 [Note] Binlog end
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'partition'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_CMP'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'INNODB_TRX'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'BLACKHOLE'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'ARCHIVE'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'MyISAM'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'MEMORY'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'CSV'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'sha256_password'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'mysql_old_password'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'mysql_native_password'
+2020-10-26 22:27:11 5280 [Note] Shutting down plugin 'binlog'
+2020-10-26 22:27:11 5280 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-10-27 08:53:19 20056 [Note] Plugin 'FEDERATED' is disabled.
+2020-10-27 08:53:19 20056 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-10-27 08:53:19 20056 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-10-27 08:53:19 20056 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-10-27 08:53:19 20056 [Note] InnoDB: Not using CPU crc32 instructions
+2020-10-27 08:53:19 20056 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-10-27 08:53:19 20056 [Note] InnoDB: Completed initialization of buffer pool
+2020-10-27 08:53:20 20056 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-10-27 08:53:20 20056 [Note] InnoDB: The log sequence numbers 1626134 and 1626134 in ibdata files do not match the log sequence number 1677602 in the ib_logfiles!
+2020-10-27 08:53:20 20056 [Note] InnoDB: Database was not shutdown normally!
+2020-10-27 08:53:20 20056 [Note] InnoDB: Starting crash recovery.
+2020-10-27 08:53:20 20056 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-10-27 08:53:21 20056 [Note] InnoDB: Restoring possible half-written data pages 
+2020-10-27 08:53:21 20056 [Note] InnoDB: from the doublewrite buffer...
+2020-10-27 08:53:28 20056 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-10-27 08:53:28 20056 [Note] InnoDB: Waiting for purge to start
+2020-10-27 08:53:28 20056 [Note] InnoDB: 5.6.13 started; log sequence number 1677602
+2020-10-27 08:53:28 20056 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-10-27 08:53:28 20056 [Note] IPv6 is available.
+2020-10-27 08:53:28 20056 [Note]   - '::' resolves to '::';
+2020-10-27 08:53:28 20056 [Note] Server socket created on IP: '::'.
+2020-10-27 09:16:48 18920 [Note] Plugin 'FEDERATED' is disabled.
+2020-10-27 09:16:48 18920 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-10-27 09:16:48 18920 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-10-27 09:16:48 18920 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-10-27 09:16:48 18920 [Note] InnoDB: Not using CPU crc32 instructions
+2020-10-27 09:16:48 18920 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-10-27 09:16:48 18920 [Note] InnoDB: Completed initialization of buffer pool
+2020-10-27 09:16:48 18920 [ERROR] InnoDB: D:\USBWebserver v8.6\mysql\data\ibdata1 can't be opened in read-write mode
+2020-10-27 09:16:48 18920 [ERROR] InnoDB: The system tablespace must be writable!
+2020-10-27 09:16:48 18920 [ERROR] Plugin 'InnoDB' init function returned error.
+2020-10-27 09:16:48 18920 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2020-10-27 09:16:48 18920 [ERROR] Unknown/unsupported storage engine: InnoDB
+2020-10-27 09:16:48 18920 [ERROR] Aborting
+
+2020-10-27 09:16:48 18920 [Note] Binlog end
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'partition'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_CMP'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'INNODB_TRX'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'BLACKHOLE'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'ARCHIVE'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'MyISAM'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'MEMORY'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'CSV'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'sha256_password'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'mysql_old_password'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'mysql_native_password'
+2020-10-27 09:16:48 18920 [Note] Shutting down plugin 'binlog'
+2020-10-27 09:16:48 18920 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-10-27 09:43:30 20968 [Note] Plugin 'FEDERATED' is disabled.
+2020-10-27 09:43:30 20968 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-10-27 09:43:30 20968 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-10-27 09:43:30 20968 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-10-27 09:43:30 20968 [Note] InnoDB: Not using CPU crc32 instructions
+2020-10-27 09:43:30 20968 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-10-27 09:43:30 20968 [Note] InnoDB: Completed initialization of buffer pool
+2020-10-27 09:43:30 20968 [ERROR] InnoDB: D:\USBWebserver v8.6\mysql\data\ibdata1 can't be opened in read-write mode
+2020-10-27 09:43:30 20968 [ERROR] InnoDB: The system tablespace must be writable!
+2020-10-27 09:43:30 20968 [ERROR] Plugin 'InnoDB' init function returned error.
+2020-10-27 09:43:30 20968 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2020-10-27 09:43:30 20968 [ERROR] Unknown/unsupported storage engine: InnoDB
+2020-10-27 09:43:30 20968 [ERROR] Aborting
+
+2020-10-27 09:43:30 20968 [Note] Binlog end
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'partition'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_CMP'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'INNODB_TRX'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'BLACKHOLE'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'ARCHIVE'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'MyISAM'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'MEMORY'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'CSV'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'sha256_password'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'mysql_old_password'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'mysql_native_password'
+2020-10-27 09:43:30 20968 [Note] Shutting down plugin 'binlog'
+2020-10-27 09:43:30 20968 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-10-27 10:02:07 17856 [Note] Plugin 'FEDERATED' is disabled.
+2020-10-27 10:02:07 17856 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-10-27 10:02:07 17856 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-10-27 10:02:07 17856 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-10-27 10:02:07 17856 [Note] InnoDB: Not using CPU crc32 instructions
+2020-10-27 10:02:07 17856 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-10-27 10:02:07 17856 [Note] InnoDB: Completed initialization of buffer pool
+2020-10-27 10:02:07 17856 [ERROR] InnoDB: D:\USBWebserver v8.6\mysql\data\ibdata1 can't be opened in read-write mode
+2020-10-27 10:02:07 17856 [ERROR] InnoDB: The system tablespace must be writable!
+2020-10-27 10:02:07 17856 [ERROR] Plugin 'InnoDB' init function returned error.
+2020-10-27 10:02:07 17856 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2020-10-27 10:02:07 17856 [ERROR] Unknown/unsupported storage engine: InnoDB
+2020-10-27 10:02:07 17856 [ERROR] Aborting
+
+2020-10-27 10:02:07 17856 [Note] Binlog end
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'partition'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_CMP'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'INNODB_TRX'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'BLACKHOLE'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'ARCHIVE'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'MyISAM'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'MEMORY'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'CSV'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'sha256_password'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'mysql_old_password'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'mysql_native_password'
+2020-10-27 10:02:07 17856 [Note] Shutting down plugin 'binlog'
+2020-10-27 10:02:07 17856 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-10-27 10:34:20 18136 [Note] Plugin 'FEDERATED' is disabled.
+2020-10-27 10:34:20 18136 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-10-27 10:34:20 18136 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-10-27 10:34:20 18136 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-10-27 10:34:20 18136 [Note] InnoDB: Not using CPU crc32 instructions
+2020-10-27 10:34:20 18136 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-10-27 10:34:20 18136 [Note] InnoDB: Completed initialization of buffer pool
+2020-10-27 10:34:20 18136 [ERROR] InnoDB: D:\USBWebserver v8.6\mysql\data\ibdata1 can't be opened in read-write mode
+2020-10-27 10:34:20 18136 [ERROR] InnoDB: The system tablespace must be writable!
+2020-10-27 10:34:20 18136 [ERROR] Plugin 'InnoDB' init function returned error.
+2020-10-27 10:34:20 18136 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2020-10-27 10:34:20 18136 [ERROR] Unknown/unsupported storage engine: InnoDB
+2020-10-27 10:34:20 18136 [ERROR] Aborting
+
+2020-10-27 10:34:20 18136 [Note] Binlog end
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'partition'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_CMP'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'INNODB_TRX'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'BLACKHOLE'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'ARCHIVE'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'MyISAM'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'MEMORY'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'CSV'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'sha256_password'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'mysql_old_password'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'mysql_native_password'
+2020-10-27 10:34:20 18136 [Note] Shutting down plugin 'binlog'
+2020-10-27 10:34:20 18136 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-10-27 11:37:27 24352 [Note] Plugin 'FEDERATED' is disabled.
+2020-10-27 11:37:27 24352 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-10-27 11:37:27 24352 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-10-27 11:37:27 24352 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-10-27 11:37:27 24352 [Note] InnoDB: Not using CPU crc32 instructions
+2020-10-27 11:37:27 24352 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-10-27 11:37:27 24352 [Note] InnoDB: Completed initialization of buffer pool
+2020-10-27 11:37:27 24352 [ERROR] InnoDB: D:\USBWebserver v8.6\mysql\data\ibdata1 can't be opened in read-write mode
+2020-10-27 11:37:27 24352 [ERROR] InnoDB: The system tablespace must be writable!
+2020-10-27 11:37:27 24352 [ERROR] Plugin 'InnoDB' init function returned error.
+2020-10-27 11:37:27 24352 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2020-10-27 11:37:27 24352 [ERROR] Unknown/unsupported storage engine: InnoDB
+2020-10-27 11:37:27 24352 [ERROR] Aborting
+
+2020-10-27 11:37:27 24352 [Note] Binlog end
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'partition'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_CMP'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'INNODB_TRX'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'BLACKHOLE'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'ARCHIVE'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'MyISAM'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'MEMORY'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'CSV'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'sha256_password'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'mysql_old_password'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'mysql_native_password'
+2020-10-27 11:37:27 24352 [Note] Shutting down plugin 'binlog'
+2020-10-27 11:37:27 24352 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-10-27 11:52:55 18636 [Note] Plugin 'FEDERATED' is disabled.
+2020-10-27 11:52:55 18636 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-10-27 11:52:55 18636 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-10-27 11:52:55 18636 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-10-27 11:52:55 18636 [Note] InnoDB: Not using CPU crc32 instructions
+2020-10-27 11:52:55 18636 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-10-27 11:52:55 18636 [Note] InnoDB: Completed initialization of buffer pool
+2020-10-27 11:52:55 18636 [ERROR] InnoDB: D:\USBWebserver v8.6\mysql\data\ibdata1 can't be opened in read-write mode
+2020-10-27 11:52:55 18636 [ERROR] InnoDB: The system tablespace must be writable!
+2020-10-27 11:52:55 18636 [ERROR] Plugin 'InnoDB' init function returned error.
+2020-10-27 11:52:55 18636 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2020-10-27 11:52:55 18636 [ERROR] Unknown/unsupported storage engine: InnoDB
+2020-10-27 11:52:55 18636 [ERROR] Aborting
+
+2020-10-27 11:52:55 18636 [Note] Binlog end
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'partition'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_CMP'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'INNODB_TRX'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'BLACKHOLE'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'ARCHIVE'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'MyISAM'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'MEMORY'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'CSV'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'sha256_password'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'mysql_old_password'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'mysql_native_password'
+2020-10-27 11:52:55 18636 [Note] Shutting down plugin 'binlog'
+2020-10-27 11:52:55 18636 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-10-27 12:00:11 24452 [Note] Plugin 'FEDERATED' is disabled.
+2020-10-27 12:00:11 24452 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-10-27 12:00:11 24452 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-10-27 12:00:11 24452 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-10-27 12:00:11 24452 [Note] InnoDB: Not using CPU crc32 instructions
+2020-10-27 12:00:11 24452 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-10-27 12:00:11 24452 [Note] InnoDB: Completed initialization of buffer pool
+2020-10-27 12:00:11 24452 [ERROR] InnoDB: D:\USBWebserver v8.6\mysql\data\ibdata1 can't be opened in read-write mode
+2020-10-27 12:00:11 24452 [ERROR] InnoDB: The system tablespace must be writable!
+2020-10-27 12:00:11 24452 [ERROR] Plugin 'InnoDB' init function returned error.
+2020-10-27 12:00:11 24452 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2020-10-27 12:00:11 24452 [ERROR] Unknown/unsupported storage engine: InnoDB
+2020-10-27 12:00:11 24452 [ERROR] Aborting
+
+2020-10-27 12:00:11 24452 [Note] Binlog end
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'partition'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_CMP'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'INNODB_TRX'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'BLACKHOLE'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'ARCHIVE'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'MyISAM'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'MEMORY'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'CSV'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'sha256_password'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'mysql_old_password'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'mysql_native_password'
+2020-10-27 12:00:11 24452 [Note] Shutting down plugin 'binlog'
+2020-10-27 12:00:11 24452 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-11-02 12:45:44 31992 [Note] Plugin 'FEDERATED' is disabled.
+2020-11-02 12:45:44 31992 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-11-02 12:45:44 31992 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-11-02 12:45:44 31992 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-11-02 12:45:44 31992 [Note] InnoDB: Not using CPU crc32 instructions
+2020-11-02 12:45:44 31992 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-11-02 12:45:45 31992 [Note] InnoDB: Completed initialization of buffer pool
+2020-11-02 12:45:45 31992 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-11-02 12:45:45 31992 [Note] InnoDB: The log sequence numbers 1626134 and 1626134 in ibdata files do not match the log sequence number 1677612 in the ib_logfiles!
+2020-11-02 12:45:45 31992 [Note] InnoDB: Database was not shutdown normally!
+2020-11-02 12:45:45 31992 [Note] InnoDB: Starting crash recovery.
+2020-11-02 12:45:45 31992 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-11-02 12:45:45 31992 [Note] InnoDB: Restoring possible half-written data pages 
+2020-11-02 12:45:45 31992 [Note] InnoDB: from the doublewrite buffer...
+2020-11-02 12:45:48 31992 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-11-02 12:45:48 31992 [Note] InnoDB: Waiting for purge to start
+2020-11-02 12:45:48 31992 [Note] InnoDB: 5.6.13 started; log sequence number 1677612
+2020-11-02 12:45:48 31992 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-11-02 12:45:48 31992 [Note] IPv6 is available.
+2020-11-02 12:45:48 31992 [Note]   - '::' resolves to '::';
+2020-11-02 12:45:48 31992 [Note] Server socket created on IP: '::'.
+2020-11-02 13:28:24 23792 [Note] Plugin 'FEDERATED' is disabled.
+2020-11-02 13:28:24 23792 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-11-02 13:28:24 23792 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-11-02 13:28:24 23792 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-11-02 13:28:24 23792 [Note] InnoDB: Not using CPU crc32 instructions
+2020-11-02 13:28:25 23792 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-11-02 13:28:25 23792 [Note] InnoDB: Completed initialization of buffer pool
+2020-11-02 13:28:25 23792 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-11-02 13:28:25 23792 [Note] InnoDB: The log sequence numbers 1626134 and 1626134 in ibdata files do not match the log sequence number 1677622 in the ib_logfiles!
+2020-11-02 13:28:25 23792 [Note] InnoDB: Database was not shutdown normally!
+2020-11-02 13:28:25 23792 [Note] InnoDB: Starting crash recovery.
+2020-11-02 13:28:25 23792 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-11-02 13:28:25 23792 [Note] InnoDB: Restoring possible half-written data pages 
+2020-11-02 13:28:25 23792 [Note] InnoDB: from the doublewrite buffer...
+2020-11-02 13:28:28 23792 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-11-02 13:28:28 23792 [Note] InnoDB: Waiting for purge to start
+2020-11-02 13:28:28 23792 [Note] InnoDB: 5.6.13 started; log sequence number 1677622
+2020-11-02 13:28:28 23792 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-11-02 13:28:28 23792 [Note] IPv6 is available.
+2020-11-02 13:28:28 23792 [Note]   - '::' resolves to '::';
+2020-11-02 13:28:28 23792 [Note] Server socket created on IP: '::'.
+2020-11-02 13:28:29 23792 [Note] Event Scheduler: Loaded 0 events
+2020-11-02 13:28:29 23792 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: ready for connections.
+Version: '5.6.13'  socket: ''  port: 3307  MySQL Community Server (GPL)
+2020-11-10 14:02:51 29028 [Note] Plugin 'FEDERATED' is disabled.
+2020-11-10 14:02:51 37188 [Note] Plugin 'FEDERATED' is disabled.
+2020-11-10 14:02:52 29028 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-11-10 14:02:52 29028 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-11-10 14:02:52 29028 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-11-10 14:02:52 37188 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-11-10 14:02:52 37188 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-11-10 14:02:52 37188 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-11-10 14:02:52 37188 [Note] InnoDB: Not using CPU crc32 instructions
+2020-11-10 14:02:52 29028 [Note] InnoDB: Not using CPU crc32 instructions
+2020-11-10 14:02:54 29028 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-11-10 14:02:54 37188 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-11-10 14:02:54 29028 [Note] InnoDB: Completed initialization of buffer pool
+2020-11-10 14:02:54 37188 [Note] InnoDB: Completed initialization of buffer pool
+2020-11-10 14:02:54 29028 [ERROR] InnoDB: D:\USBWebserver v8.6\mysql\data\ibdata1 can't be opened in read-write mode
+2020-11-10 14:02:54 29028 [ERROR] InnoDB: The system tablespace must be writable!
+2020-11-10 14:02:54 29028 [ERROR] Plugin 'InnoDB' init function returned error.
+2020-11-10 14:02:54 29028 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2020-11-10 14:02:54 29028 [ERROR] Unknown/unsupported storage engine: InnoDB
+2020-11-10 14:02:54 29028 [ERROR] Aborting
+
+2020-11-10 14:02:54 29028 [Note] Binlog end
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'partition'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-11-10 14:02:54 37188 [Note] InnoDB: Highest supported file format is Barra2uda.
+11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-11-10 14:02:54 37188 [Note] InnoDB: The log sequence numbers 1626134 and 162613202n i11-10 f1les do no9 m8tch th]e log snequewn plugin 'IN6N7D6_2UFFER_PA GbElog
+files!
+2020-11-10 14:02:54 29028 [0ote] Shuttin:g2 down p188gin 'INNOIBnnoDB: Database was no
+t shutdown normally!
+2020-11-10 14:02:54 371880 14:02:54 29028 Starting crtsh recovery.
+ugin 'INNODB_CMP_PER_INDEX'
+2020-11-10 14:02:54 37188 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_CMP'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'INNODB_TRX'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'BLACKHOLE'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'ARCHIVE'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'MyISAM'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'MEMORY'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'CSV'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'sha256_password'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'mysql_old_password'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'mysql_native_password'
+2020-11-10 14:02:54 29028 [Note] Shutting down plugin 'binlog'
+2020-11-10 14:02:56 29028 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-11-10 14:02:57 37188 [Note] InnoDB: Restoring possible half-written data pages 
+2020-11-10 14:02:57 37188 [Note] InnoDB: from the doublewrite buffer...
+2020-11-10 14:02:58 37188 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-11-10 14:02:58 37188 [Note] InnoDB: Waiting for purge to start
+2020-11-10 14:02:58 37188 [Note] InnoDB: 5.6.13 started; log sequence number 1677632
+2020-11-10 14:02:58 37188 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-11-10 14:02:58 37188 [Note] IPv6 is available.
+2020-11-10 14:02:58 37188 [Note]   - '::' resolves to '::';
+2020-11-10 14:02:58 37188 [Note] Server socket created on IP: '::'.
+2020-11-12 09:18:29 11224 [Note] Plugin 'FEDERATED' is disabled.
+2020-11-12 09:18:30 11224 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-11-12 09:18:30 11224 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-11-12 09:18:30 11224 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-11-12 09:18:30 11224 [Note] InnoDB: Not using CPU crc32 instructions
+2020-11-12 09:18:30 11224 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-11-12 09:18:31 11224 [Note] InnoDB: Completed initialization of buffer pool
+2020-11-12 09:18:31 11224 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-11-12 09:18:32 11224 [Note] InnoDB: The log sequence numbers 1626134 and 1626134 in ibdata files do not match the log sequence number 1677642 in the ib_logfiles!
+2020-11-12 09:18:32 11224 [Note] InnoDB: Database was not shutdown normally!
+2020-11-12 09:18:32 11224 [Note] InnoDB: Starting crash recovery.
+2020-11-12 09:18:32 11224 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-11-12 09:18:32 11224 [Note] InnoDB: Restoring possible half-written data pages 
+2020-11-12 09:18:32 11224 [Note] InnoDB: from the doublewrite buffer...
+2020-11-12 09:18:37 11224 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-11-12 09:18:37 11224 [Note] InnoDB: Waiting for purge to start
+2020-11-12 09:18:37 11224 [Note] InnoDB: 5.6.13 started; log sequence number 1677642
+2020-11-12 09:18:37 11224 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-11-12 09:18:37 11224 [Note] IPv6 is available.
+2020-11-12 09:18:37 11224 [Note]   - '::' resolves to '::';
+2020-11-12 09:18:37 11224 [Note] Server socket created on IP: '::'.
+2020-11-16 20:03:52 10576 [Note] Plugin 'FEDERATED' is disabled.
+2020-11-16 20:03:52 10576 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-11-16 20:03:52 10576 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-11-16 20:03:52 10576 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-11-16 20:03:52 10576 [Note] InnoDB: Not using CPU crc32 instructions
+2020-11-16 20:03:52 10576 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-11-16 20:03:52 10576 [Note] InnoDB: Completed initialization of buffer pool
+2020-11-16 20:03:52 10576 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-11-16 20:03:52 10576 [Note] InnoDB: The log sequence numbers 1626134 and 1626134 in ibdata files do not match the log sequence number 1677809 in the ib_logfiles!
+2020-11-16 20:03:52 10576 [Note] InnoDB: Database was not shutdown normally!
+2020-11-16 20:03:52 10576 [Note] InnoDB: Starting crash recovery.
+2020-11-16 20:03:52 10576 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-11-16 20:03:52 10576 [Note] InnoDB: Restoring possible half-written data pages 
+2020-11-16 20:03:52 10576 [Note] InnoDB: from the doublewrite buffer...
+2020-11-16 20:03:55 10576 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-11-16 20:03:55 10576 [Note] InnoDB: Waiting for purge to start
+2020-11-16 20:03:55 10576 [Note] InnoDB: 5.6.13 started; log sequence number 1677809
+2020-11-16 20:03:55 10576 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-11-16 20:03:55 10576 [Note] IPv6 is available.
+2020-11-16 20:03:55 10576 [Note]   - '::' resolves to '::';
+2020-11-16 20:03:55 10576 [Note] Server socket created on IP: '::'.
+2020-11-16 20:16:06 804 [Note] Plugin 'FEDERATED' is disabled.
+2020-11-16 20:16:06 804 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-11-16 20:16:06 804 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-11-16 20:16:06 804 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-11-16 20:16:06 804 [Note] InnoDB: Not using CPU crc32 instructions
+2020-11-16 20:16:06 804 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-11-16 20:16:06 804 [Note] InnoDB: Completed initialization of buffer pool
+2020-11-16 20:16:06 804 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-11-16 20:16:06 804 [Note] InnoDB: The log sequence numbers 1626134 and 1626134 in ibdata files do not match the log sequence number 1677819 in the ib_logfiles!
+2020-11-16 20:16:06 804 [Note] InnoDB: Database was not shutdown normally!
+2020-11-16 20:16:06 804 [Note] InnoDB: Starting crash recovery.
+2020-11-16 20:16:06 804 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-11-16 20:16:06 804 [Note] InnoDB: Restoring possible half-written data pages 
+2020-11-16 20:16:06 804 [Note] InnoDB: from the doublewrite buffer...
+2020-11-16 20:16:07 804 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-11-16 20:16:07 804 [Note] InnoDB: Waiting for purge to start
+2020-11-16 20:16:07 804 [Note] InnoDB: 5.6.13 started; log sequence number 1677819
+2020-11-16 20:16:07 804 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-11-16 20:16:07 804 [Note] IPv6 is available.
+2020-11-16 20:16:07 804 [Note]   - '::' resolves to '::';
+2020-11-16 20:16:07 804 [Note] Server socket created on IP: '::'.
+2020-11-16 20:16:07 804 [ERROR] Can't start server: Bind on TCP/IP port: No such file or directory
+2020-11-16 20:16:07 804 [ERROR] Do you already have another mysqld server running on port: 3307 ?
+2020-11-16 20:16:07 804 [ERROR] Aborting
+
+2020-11-16 20:16:07 804 [Note] Binlog end
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'partition'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_CMP'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'INNODB_TRX'
+2020-11-16 20:16:07 804 [Note] Shutting down plugin 'InnoDB'
+2020-11-16 20:16:07 804 [Note] InnoDB: FTS optimize thread exiting.
+2020-11-16 20:16:07 804 [Note] InnoDB: Starting shutdown...
+2020-11-16 20:16:10 804 [Note] InnoDB: Shutdown completed; log sequence number 1677845
+2020-11-16 20:16:10 804 [Note] Shutting down plugin 'BLACKHOLE'
+2020-11-16 20:16:10 804 [Note] Shutting down plugin 'ARCHIVE'
+2020-11-16 20:16:10 804 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-11-16 20:16:10 804 [Note] Shutting down plugin 'MyISAM'
+2020-11-16 20:16:10 804 [Note] Shutting down plugin 'MEMORY'
+2020-11-16 20:16:10 804 [Note] Shutting down plugin 'CSV'
+2020-11-16 20:16:10 804 [Note] Shutting down plugin 'sha256_password'
+2020-11-16 20:16:10 804 [Note] Shutting down plugin 'mysql_old_password'
+2020-11-16 20:16:10 804 [Note] Shutting down plugin 'mysql_native_password'
+2020-11-16 20:16:10 804 [Note] Shutting down plugin 'binlog'
+2020-11-16 20:16:10 804 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-11-16 20:16:45 17780 [Note] Plugin 'FEDERATED' is disabled.
+2020-11-16 20:16:45 17780 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-11-16 20:16:45 17780 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-11-16 20:16:45 17780 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-11-16 20:16:45 17780 [Note] InnoDB: Not using CPU crc32 instructions
+2020-11-16 20:16:45 17780 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-11-16 20:16:45 17780 [Note] InnoDB: Completed initialization of buffer pool
+2020-11-16 20:16:45 17780 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-11-16 20:16:45 17780 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-11-16 20:16:45 17780 [Note] InnoDB: Waiting for purge to start
+2020-11-16 20:16:45 17780 [Note] InnoDB: 5.6.13 started; log sequence number 1677845
+2020-11-16 20:16:45 17780 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-11-16 20:16:45 17780 [Note] IPv6 is available.
+2020-11-16 20:16:45 17780 [Note]   - '::' resolves to '::';
+2020-11-16 20:16:45 17780 [Note] Server socket created on IP: '::'.
+2020-11-17 14:04:58 21672 [Note] Plugin 'FEDERATED' is disabled.
+2020-11-17 14:05:01 21672 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-11-17 14:05:01 21672 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-11-17 14:05:01 21672 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-11-17 14:05:01 21672 [Note] InnoDB: Not using CPU crc32 instructions
+2020-11-17 14:05:01 21672 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-11-17 14:05:01 21672 [Note] InnoDB: Completed initialization of buffer pool
+2020-11-17 14:05:01 21672 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-11-17 14:05:01 21672 [Note] InnoDB: The log sequence numbers 1677845 and 1677845 in ibdata files do not match the log sequence number 1677855 in the ib_logfiles!
+2020-11-17 14:05:01 21672 [Note] InnoDB: Database was not shutdown normally!
+2020-11-17 14:05:01 21672 [Note] InnoDB: Starting crash recovery.
+2020-11-17 14:05:01 21672 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-11-17 14:05:02 21672 [Note] InnoDB: Restoring possible half-written data pages 
+2020-11-17 14:05:02 21672 [Note] InnoDB: from the doublewrite buffer...
+2020-11-17 14:05:03 21672 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-11-17 14:05:03 21672 [Note] InnoDB: Waiting for purge to start
+2020-11-17 14:05:03 21672 [Note] InnoDB: 5.6.13 started; log sequence number 1677855
+2020-11-17 14:05:03 21672 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-11-17 14:05:03 21672 [Note] IPv6 is available.
+2020-11-17 14:05:03 21672 [Note]   - '::' resolves to '::';
+2020-11-17 14:05:03 21672 [Note] Server socket created on IP: '::'.
+2020-11-17 14:05:03 21672 [ERROR] Can't start server: Bind on TCP/IP port: No such file or directory
+2020-11-17 14:05:03 21672 [ERROR] Do you already have another mysqld server running on port: 3307 ?
+2020-11-17 14:05:03 21672 [ERROR] Aborting
+
+2020-11-17 14:05:03 21672 [Note] Binlog end
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'partition'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-11-17 14:05:03 21672 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-11-17 14:05:05 21672 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-11-17 14:05:05 21672 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-11-17 14:05:05 21672 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-11-17 14:05:05 21672 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-11-17 14:05:05 21672 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-11-17 14:05:05 21672 [Note] Shutting down plugin 'INNODB_CMP'
+2020-11-17 14:05:05 21672 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-11-17 14:05:05 21672 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-11-17 14:05:05 21672 [Note] Shutting down plugin 'INNODB_TRX'
+2020-11-17 14:05:05 21672 [Note] Shutting down plugin 'InnoDB'
+2020-11-17 14:05:05 21672 [Note] InnoDB: FTS optimize thread exiting.
+2020-11-17 14:05:05 21672 [Note] InnoDB: Starting shutdown...
+2020-11-17 14:05:07 21672 [Note] InnoDB: Shutdown completed; log sequence number 1677865
+2020-11-17 14:05:07 21672 [Note] Shutting down plugin 'BLACKHOLE'
+2020-11-17 14:05:07 21672 [Note] Shutting down plugin 'ARCHIVE'
+2020-11-17 14:05:07 21672 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-11-17 14:05:07 21672 [Note] Shutting down plugin 'MyISAM'
+2020-11-17 14:05:07 21672 [Note] Shutting down plugin 'MEMORY'
+2020-11-17 14:05:07 21672 [Note] Shutting down plugin 'CSV'
+2020-11-17 14:05:07 21672 [Note] Shutting down plugin 'sha256_password'
+2020-11-17 14:05:07 21672 [Note] Shutting down plugin 'mysql_old_password'
+2020-11-17 14:05:07 21672 [Note] Shutting down plugin 'mysql_native_password'
+2020-11-17 14:05:07 21672 [Note] Shutting down plugin 'binlog'
+2020-11-17 14:05:07 21672 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-11-17 14:05:28 22444 [Note] Plugin 'FEDERATED' is disabled.
+2020-11-17 14:05:28 22444 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-11-17 14:05:28 22444 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-11-17 14:05:28 22444 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-11-17 14:05:28 22444 [Note] InnoDB: Not using CPU crc32 instructions
+2020-11-17 14:05:28 22444 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-11-17 14:05:28 22444 [Note] InnoDB: Completed initialization of buffer pool
+2020-11-17 14:05:28 22444 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-11-17 14:05:28 22444 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-11-17 14:05:28 22444 [Note] InnoDB: Waiting for purge to start
+2020-11-17 14:05:28 22444 [Note] InnoDB: 5.6.13 started; log sequence number 1677865
+2020-11-17 14:05:28 22444 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-11-17 14:05:28 22444 [Note] IPv6 is available.
+2020-11-17 14:05:28 22444 [Note]   - '::' resolves to '::';
+2020-11-17 14:05:28 22444 [Note] Server socket created on IP: '::'.
+2020-11-17 14:05:38 23516 [Note] Plugin 'FEDERATED' is disabled.
+2020-11-17 14:05:38 23516 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-11-17 14:05:38 23516 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-11-17 14:05:38 23516 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-11-17 14:05:38 23516 [Note] InnoDB: Not using CPU crc32 instructions
+2020-11-17 14:05:38 23516 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-11-17 14:05:38 23516 [Note] InnoDB: Completed initialization of buffer pool
+2020-11-17 14:05:38 23516 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-11-17 14:05:38 23516 [Note] InnoDB: Log scan progressed past the checkpoint lsn 1677865
+2020-11-17 14:05:38 23516 [Note] InnoDB: Database was not shutdown normally!
+2020-11-17 14:05:38 23516 [Note] InnoDB: Starting crash recovery.
+2020-11-17 14:05:38 23516 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-11-17 14:05:39 23516 [Note] InnoDB: Restoring possible half-written data pages 
+2020-11-17 14:05:39 23516 [Note] InnoDB: from the doublewrite buffer...
+InnoDB: Doing recovery: scanned up to log sequence number 1677875
+2020-11-17 14:05:39 23516 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-11-17 14:05:40 23516 [Note] InnoDB: Waiting for purge to start
+2020-11-17 14:05:40 23516 [Note] InnoDB: 5.6.13 started; log sequence number 1677875
+2020-11-17 14:05:40 23516 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-11-17 14:05:40 23516 [Note] IPv6 is available.
+2020-11-17 14:05:40 23516 [Note]   - '::' resolves to '::';
+2020-11-17 14:05:40 23516 [Note] Server socket created on IP: '::'.
+2020-11-23 19:54:46 19972 [Note] Plugin 'FEDERATED' is disabled.
+2020-11-23 19:54:48 19972 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-11-23 19:54:48 19972 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-11-23 19:54:48 19972 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-11-23 19:54:49 19972 [Note] InnoDB: Not using CPU crc32 instructions
+2020-11-23 19:54:49 19972 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-11-23 19:54:49 19972 [Note] InnoDB: Completed initialization of buffer pool
+2020-11-23 19:54:49 19972 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-11-23 19:54:49 19972 [Note] InnoDB: The log sequence numbers 1677865 and 1677865 in ibdata files do not match the log sequence number 1677885 in the ib_logfiles!
+2020-11-23 19:54:49 19972 [Note] InnoDB: Database was not shutdown normally!
+2020-11-23 19:54:49 19972 [Note] InnoDB: Starting crash recovery.
+2020-11-23 19:54:49 19972 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-11-23 19:54:50 19972 [Note] InnoDB: Restoring possible half-written data pages 
+2020-11-23 19:54:50 19972 [Note] InnoDB: from the doublewrite buffer...
+2020-11-23 19:54:57 19972 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-11-23 19:54:57 19972 [Note] InnoDB: Waiting for purge to start
+2020-11-23 19:54:57 19972 [Note] InnoDB: 5.6.13 started; log sequence number 1677885
+2020-11-23 19:54:57 19972 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-11-23 19:54:57 19972 [Note] IPv6 is available.
+2020-11-23 19:54:57 19972 [Note]   - '::' resolves to '::';
+2020-11-23 19:54:57 19972 [Note] Server socket created on IP: '::'.
+2020-11-24 09:44:25 1956 [Note] Plugin 'FEDERATED' is disabled.
+2020-11-24 09:44:26 1956 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-11-24 09:44:26 1956 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-11-24 09:44:26 1956 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-11-24 09:44:27 1956 [Note] InnoDB: Not using CPU crc32 instructions
+2020-11-24 09:44:27 1956 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-11-24 09:44:27 1956 [Note] InnoDB: Completed initialization of buffer pool
+2020-11-24 09:44:27 1956 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-11-24 09:44:27 1956 [Note] InnoDB: The log sequence numbers 1677865 and 1677865 in ibdata files do not match the log sequence number 1677895 in the ib_logfiles!
+2020-11-24 09:44:27 1956 [Note] InnoDB: Database was not shutdown normally!
+2020-11-24 09:44:28 1956 [Note] InnoDB: Starting crash recovery.
+2020-11-24 09:44:28 1956 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-11-24 09:44:28 1956 [Note] InnoDB: Restoring possible half-written data pages 
+2020-11-24 09:44:28 1956 [Note] InnoDB: from the doublewrite buffer...
+2020-11-24 09:44:34 1956 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-11-24 09:44:34 1956 [Note] InnoDB: Waiting for purge to start
+2020-11-24 09:44:34 1956 [Note] InnoDB: 5.6.13 started; log sequence number 1677895
+2020-11-24 09:44:36 1956 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-11-24 09:44:36 1956 [Note] IPv6 is available.
+2020-11-24 09:44:36 1956 [Note]   - '::' resolves to '::';
+2020-11-24 09:44:36 1956 [Note] Server socket created on IP: '::'.
+2020-11-24 09:44:36 1956 [ERROR] Can't start server: Bind on TCP/IP port: No such file or directory
+2020-11-24 09:44:36 1956 [ERROR] Do you already have another mysqld server running on port: 3307 ?
+2020-11-24 09:44:36 1956 [ERROR] Aborting
+
+2020-11-24 09:44:37 1956 [Note] Binlog end
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'partition'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_CMP'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'INNODB_TRX'
+2020-11-24 09:44:37 1956 [Note] Shutting down plugin 'InnoDB'
+2020-11-24 09:44:37 1956 [Note] InnoDB: FTS optimize thread exiting.
+2020-11-24 09:44:37 1956 [Note] InnoDB: Starting shutdown...
+2020-11-24 09:44:38 1956 [Note] InnoDB: Shutdown completed; log sequence number 1677905
+2020-11-24 09:44:38 1956 [Note] Shutting down plugin 'BLACKHOLE'
+2020-11-24 09:44:38 1956 [Note] Shutting down plugin 'ARCHIVE'
+2020-11-24 09:44:38 1956 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-11-24 09:44:38 1956 [Note] Shutting down plugin 'MyISAM'
+2020-11-24 09:44:38 1956 [Note] Shutting down plugin 'MEMORY'
+2020-11-24 09:44:38 1956 [Note] Shutting down plugin 'CSV'
+2020-11-24 09:44:38 1956 [Note] Shutting down plugin 'sha256_password'
+2020-11-24 09:44:38 1956 [Note] Shutting down plugin 'mysql_old_password'
+2020-11-24 09:44:38 1956 [Note] Shutting down plugin 'mysql_native_password'
+2020-11-24 09:44:38 1956 [Note] Shutting down plugin 'binlog'
+2020-11-24 09:44:38 1956 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-11-26 09:46:47 29732 [Note] Plugin 'FEDERATED' is disabled.
+2020-11-26 09:46:48 29732 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-11-26 09:46:48 29732 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-11-26 09:46:48 29732 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-11-26 09:46:48 29732 [Note] InnoDB: Not using CPU crc32 instructions
+2020-11-26 09:46:49 29732 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-11-26 09:46:49 29732 [Note] InnoDB: Completed initialization of buffer pool
+2020-11-26 09:46:50 29732 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-11-26 09:46:50 29732 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-11-26 09:46:50 29732 [Note] InnoDB: Waiting for purge to start
+2020-11-26 09:46:50 29732 [Note] InnoDB: 5.6.13 started; log sequence number 1677905
+2020-11-26 09:46:50 29732 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-11-26 09:46:50 29732 [Note] IPv6 is available.
+2020-11-26 09:46:50 29732 [Note]   - '::' resolves to '::';
+2020-11-26 09:46:50 29732 [Note] Server socket created on IP: '::'.
+2020-11-30 12:55:42 15888 [Note] Plugin 'FEDERATED' is disabled.
+2020-11-30 12:55:43 15888 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-11-30 12:55:43 15888 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-11-30 12:55:43 15888 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-11-30 12:55:43 15888 [Note] InnoDB: Not using CPU crc32 instructions
+2020-11-30 12:55:43 15888 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-11-30 12:55:43 15888 [Note] InnoDB: Completed initialization of buffer pool
+2020-11-30 12:55:44 15888 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-11-30 12:55:44 15888 [Note] InnoDB: The log sequence numbers 1677905 and 1677905 in ibdata files do not match the log sequence number 1677915 in the ib_logfiles!
+2020-11-30 12:55:44 15888 [Note] InnoDB: Database was not shutdown normally!
+2020-11-30 12:55:44 15888 [Note] InnoDB: Starting crash recovery.
+2020-11-30 12:55:44 15888 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-11-30 12:55:45 15888 [Note] InnoDB: Restoring possible half-written data pages 
+2020-11-30 12:55:45 15888 [Note] InnoDB: from the doublewrite buffer...
+2020-11-30 12:55:49 15888 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-11-30 12:55:52 15888 [Note] InnoDB: Waiting for purge to start
+2020-11-30 12:55:53 15888 [Note] InnoDB: 5.6.13 started; log sequence number 1677915
+2020-11-30 12:55:53 15888 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-11-30 12:55:53 15888 [Note] IPv6 is available.
+2020-11-30 12:55:53 15888 [Note]   - '::' resolves to '::';
+2020-11-30 12:55:53 15888 [Note] Server socket created on IP: '::'.
+22020-12-01 09:27:24 1532 [Note] Plugin 'FEDERATED' is disabled.
+2020-12-01 09:27:27 1532 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-12-01 09:27:27 1532 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-12-01 09:27:27 1532 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-12-01 09:27:27 1532 [Note] InnoDB: Not using CPU crc32 instructions
+2020-12-01 09:27:27 1532 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-12-01 09:27:27 1532 [Note] InnoDB: Completed initialization of buffer pool
+2020-12-01 09:27:27 1532 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-12-01 09:27:28 1532 [Note] InnoDB: The log sequence numbers 1677905 and 1677905 in ibdata files do not match the log sequence number 1677925 in the ib_logfiles!
+2020-12-01 09:27:28 1532 [Note] InnoDB: Database was not shutdown normally!
+2020-12-01 09:27:28 1532 [Note] InnoDB: Starting crash recovery.
+2020-12-01 09:27:28 1532 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-12-01 09:27:29 1532 [Note] InnoDB: Restoring possible half-written data pages 
+2020-12-01 09:27:29 1532 [Note] InnoDB: from the doublewrite buffer...
+2020-12-01 09:27:29 1532 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-12-01 09:27:29 1532 [Note] InnoDB: Waiting for purge to start
+2020-12-01 09:27:30 1532 [Note] InnoDB: 5.6.13 started; log sequence number 1677925
+2020-12-01 09:27:30 1532 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-12-01 09:27:30 1532 [Note] IPv6 is available.
+2020-12-01 09:27:30 1532 [Note]   - '::' resolves to '::';
+2020-12-01 09:27:30 1532 [Note] Server socket created on IP: '::'.
+2020-12-01 09:27:30 1532 [ERROR] Can't start server: Bind on TCP/IP port: No such file or directory
+2020-12-01 09:27:30 1532 [ERROR] Do you already have another mysqld server running on port: 3307 ?
+2020-12-01 09:27:30 1532 [ERROR] Aborting
+
+2020-12-01 09:27:30 1532 [Note] Binlog end
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'partition'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_CMP'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'INNODB_TRX'
+2020-12-01 09:27:30 1532 [Note] Shutting down plugin 'InnoDB'
+2020-12-01 09:27:30 1532 [Note] InnoDB: FTS optimize thread exiting.
+2020-12-01 09:27:30 1532 [Note] InnoDB: Starting shutdown...
+2020-12-01 09:27:32 1532 [Note] InnoDB: Shutdown completed; log sequence number 1677935
+2020-12-01 09:27:32 1532 [Note] Shutting down plugin 'BLACKHOLE'
+2020-12-01 09:27:32 1532 [Note] Shutting down plugin 'ARCHIVE'
+2020-12-01 09:27:32 1532 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-12-01 09:27:32 1532 [Note] Shutting down plugin 'MyISAM'
+2020-12-01 09:27:32 1532 [Note] Shutting down plugin 'MEMORY'
+2020-12-01 09:27:32 1532 [Note] Shutting down plugin 'CSV'
+2020-12-01 09:27:32 1532 [Note] Shutting down plugin 'sha256_password'
+2020-12-01 09:27:32 1532 [Note] Shutting down plugin 'mysql_old_password'
+2020-12-01 09:27:32 1532 [Note] Shutting down plugin 'mysql_native_password'
+2020-12-01 09:27:32 1532 [Note] Shutting down plugin 'binlog'
+2020-12-01 09:27:32 1532 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-12-01 09:29:01 8592 [Note] Plugin 'FEDERATED' is disabled.
+2020-12-01 09:29:01 8592 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-12-01 09:29:01 8592 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-12-01 09:29:01 8592 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-12-01 09:29:01 8592 [Note] InnoDB: Not using CPU crc32 instructions
+2020-12-01 09:29:01 8592 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-12-01 09:29:01 8592 [Note] InnoDB: Completed initialization of buffer pool
+2020-12-01 09:29:01 8592 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-12-01 09:29:01 8592 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-12-01 09:29:01 8592 [Note] InnoDB: Waiting for purge to start
+2020-12-01 09:29:01 8592 [Note] InnoDB: 5.6.13 started; log sequence number 1677935
+2020-12-01 09:29:01 8592 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-12-01 09:29:01 8592 [Note] IPv6 is available.
+2020-12-01 09:29:01 8592 [Note]   - '::' resolves to '::';
+2020-12-01 09:29:01 8592 [Note] Server socket created on IP: '::'.
+2020-12-01 09:29:01 8592 [ERROR] Can't start server: Bind on TCP/IP port: No such file or directory
+2020-12-01 09:29:01 8592 [ERROR] Do you already have another mysqld server running on port: 3307 ?
+2020-12-01 09:29:01 8592 [ERROR] Aborting
+
+2020-12-01 09:29:01 8592 [Note] Binlog end
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'partition'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_CMP'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'INNODB_TRX'
+2020-12-01 09:29:01 8592 [Note] Shutting down plugin 'InnoDB'
+2020-12-01 09:29:01 8592 [Note] InnoDB: FTS optimize thread exiting.
+2020-12-01 09:29:01 8592 [Note] InnoDB: Starting shutdown...
+2020-12-01 09:29:05 8592 [Note] InnoDB: Shutdown completed; log sequence number 1677945
+2020-12-01 09:29:05 8592 [Note] Shutting down plugin 'BLACKHOLE'
+2020-12-01 09:29:05 8592 [Note] Shutting down plugin 'ARCHIVE'
+2020-12-01 09:29:05 8592 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-12-01 09:29:05 8592 [Note] Shutting down plugin 'MyISAM'
+2020-12-01 09:29:05 8592 [Note] Shutting down plugin 'MEMORY'
+2020-12-01 09:29:05 8592 [Note] Shutting down plugin 'CSV'
+2020-12-01 09:29:05 8592 [Note] Shutting down plugin 'sha256_password'
+2020-12-01 09:29:05 8592 [Note] Shutting down plugin 'mysql_old_password'
+2020-12-01 09:29:05 8592 [Note] Shutting down plugin 'mysql_native_password'
+2020-12-01 09:29:05 8592 [Note] Shutting down plugin 'binlog'
+2020-12-01 09:29:05 8592 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-12-01 09:33:45 22300 [Note] Plugin 'FEDERATED' is disabled.
+2020-12-01 09:33:45 22300 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-12-01 09:33:45 22300 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-12-01 09:33:45 22300 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-12-01 09:33:45 22300 [Note] InnoDB: Not using CPU crc32 instructions
+2020-12-01 09:33:45 22300 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-12-01 09:33:45 22300 [Note] InnoDB: Completed initialization of buffer pool
+2020-12-01 09:33:45 22300 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-12-01 09:33:45 22300 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-12-01 09:33:45 22300 [Note] InnoDB: Waiting for purge to start
+2020-12-01 09:33:46 22300 [Note] InnoDB: 5.6.13 started; log sequence number 1677945
+2020-12-01 09:33:46 22300 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-12-01 09:33:46 22300 [Note] IPv6 is available.
+2020-12-01 09:33:46 22300 [Note]   - '::' resolves to '::';
+2020-12-01 09:33:46 22300 [Note] Server socket created on IP: '::'.
+2020-12-01 09:47:42 18668 [Note] Plugin 'FEDERATED' is disabled.
+2020-12-01 09:47:42 18668 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-12-01 09:47:42 18668 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-12-01 09:47:42 18668 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-12-01 09:47:42 18668 [Note] InnoDB: Not using CPU crc32 instructions
+2020-12-01 09:47:42 18668 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-12-01 09:47:42 18668 [Note] InnoDB: Completed initialization of buffer pool
+2020-12-01 09:47:42 18668 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-12-01 09:47:42 18668 [Note] InnoDB: The log sequence numbers 1677945 and 1677945 in ibdata files do not match the log sequence number 1701856 in the ib_logfiles!
+2020-12-01 09:47:42 18668 [Note] InnoDB: Database was not shutdown normally!
+2020-12-01 09:47:42 18668 [Note] InnoDB: Starting crash recovery.
+2020-12-01 09:47:42 18668 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-12-01 09:47:42 18668 [Note] InnoDB: Restoring possible half-written data pages 
+2020-12-01 09:47:42 18668 [Note] InnoDB: from the doublewrite buffer...
+2020-12-01 09:47:42 18668 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-12-01 09:47:42 18668 [Note] InnoDB: Waiting for purge to start
+2020-12-01 09:47:43 18668 [Note] InnoDB: 5.6.13 started; log sequence number 1701856
+2020-12-01 09:47:43 18668 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-12-01 09:47:43 18668 [Note] IPv6 is available.
+2020-12-01 09:47:43 18668 [Note]   - '::' resolves to '::';
+2020-12-01 09:47:43 18668 [Note] Server socket created on IP: '::'.
+2020-12-01 09:47:43 18668 [Note] Event Scheduler: Loaded 0 events
+2020-12-01 09:47:43 18668 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: ready for connections.
+Version: '5.6.13'  socket: ''  port: 3307  MySQL Community Server (GPL)
+                                                                                                                           - - [26/Nov/2020:10:36:06 +0000] "GET http://detectportal.firefox.com/success.txt HTTP/1.1" 404 209
+::1 - - [26/Nov/2020:10:36:06 +0000] "GET http://detectportal.firefox.com/success.txt HTTP/1.1" 404 209
+::1 - - [26/Nov/2020:10:36:06 +0000] "GET http://detectportal.firefox.com/success.txt HTTP/1.1" 404 209
+::1 - - [26/Nov/2020:10:36:06 +0000] "GET http://detectportal.firefox.com/success.txt HTTP/1.1" 404 209
+::1 - - [26/Nov/2020:10:36:06 +0000] "GET http://detectportal.firefox.com/success.txt HTTP/1.1" 404 209
+::1 - - [26/Nov/2020:10:37:06 +0000] "GET http://detectportal.firefox.com/success.txt HTTP/1.1" 404 209
+::1 - - [26/Nov/2020:10:37:06 +0000] "GET http://detectportal.firefox.com/success.txt HTTP/1.1" 404 209
+::1 - - [26/Nov/2020:10:37:06 +0000] "GET http://detectportal.firefox.com/success.txt HTTP/1.1" 404 209
+::1 - - [26/Nov/2020:10:37:06 +0000] "GET http://detectportal.firefox.com/success.txt HTTP/1.1" 404 209
+::1 - - [26/Nov/2020:10:37:06 +0000] "GET http://detectportal.firefox.com/success.tÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2020-12-03 09:21:50 20104 [Note] Plugin 'FEDERATED' is disabled.
+2020-12-03 09:21:52 20104 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-12-03 09:21:52 20104 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-12-03 09:21:52 20104 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-12-03 09:21:52 20104 [Note] InnoDB: Not using CPU crc32 instructions
+2020-12-03 09:21:52 20104 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-12-03 09:21:52 20104 [Note] InnoDB: Completed initialization of buffer pool
+2020-12-03 09:21:52 20104 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-12-03 09:21:52 20104 [Note] InnoDB: The log sequence numbers 1677945 and 1677945 in ibdata files do not match the log sequence number 1721765 in the ib_logfiles!
+2020-12-03 09:21:52 20104 [Note] InnoDB: Database was not shutdown normally!
+2020-12-03 09:21:52 20104 [Note] InnoDB: Starting crash recovery.
+2020-12-03 09:21:52 20104 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-12-03 09:21:54 20104 [Note] InnoDB: Restoring possible half-written data pages 
+2020-12-03 09:21:54 20104 [Note] InnoDB: from the doublewrite buffer...
+2020-12-03 09:22:01 20104 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-12-03 09:22:01 20104 [Note] InnoDB: Waiting for purge to start
+2020-12-03 09:22:01 20104 [Note] InnoDB: 5.6.13 started; log sequence number 1721765
+2020-12-03 09:22:01 20104 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-12-03 09:22:01 20104 [Note] IPv6 is available.
+2020-12-03 09:22:01 20104 [Note]   - '::' resolves to '::';
+2020-12-03 09:22:01 20104 [Note] Server socket created on IP: '::'.
+2020-12-03 09:44:43 5824 [Note] Plugin 'FEDERATED' is disabled.
+2020-12-03 09:44:43 5824 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-12-03 09:44:43 5824 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-12-03 09:44:43 5824 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-12-03 09:44:43 5824 [Note] InnoDB: Not using CPU crc32 instructions
+2020-12-03 09:44:43 5824 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-12-03 09:44:43 5824 [Note] InnoDB: Completed initialization of buffer pool
+2020-12-03 09:44:43 5824 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-12-03 09:44:43 5824 [Note] InnoDB: The log sequence numbers 1677945 and 1677945 in ibdata files do not match the log sequence number 1721939 in the ib_logfiles!
+2020-12-03 09:44:43 5824 [Note] InnoDB: Database was not shutdown normally!
+2020-12-03 09:44:43 5824 [Note] InnoDB: Starting crash recovery.
+2020-12-03 09:44:43 5824 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2020-12-03 09:44:43 5824 [Note] InnoDB: Restoring possible half-written data pages 
+2020-12-03 09:44:43 5824 [Note] InnoDB: from the doublewrite buffer...
+2020-12-03 09:44:44 5824 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-12-03 09:44:44 5824 [Note] InnoDB: Waiting for purge to start
+2020-12-03 09:44:44 5824 [Note] InnoDB: 5.6.13 started; log sequence number 1721939
+2020-12-03 09:44:45 5824 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-12-03 09:44:45 5824 [Note] IPv6 is available.
+2020-12-03 09:44:45 5824 [Note]   - '::' resolves to '::';
+2020-12-03 09:44:45 5824 [Note] Server socket created on IP: '::'.
+2020-12-03 09:44:45 5824 [ERROR] Can't start server: Bind on TCP/IP port: No such file or directory
+2020-12-03 09:44:45 5824 [ERROR] Do you already have another mysqld server running on port: 3307 ?
+2020-12-03 09:44:45 5824 [ERROR] Aborting
+
+2020-12-03 09:44:45 5824 [Note] Binlog end
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'partition'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_CMP'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'INNODB_TRX'
+2020-12-03 09:44:45 5824 [Note] Shutting down plugin 'InnoDB'
+2020-12-03 09:44:45 5824 [Note] InnoDB: FTS optimize thread exiting.
+2020-12-03 09:44:45 5824 [Note] InnoDB: Starting shutdown...
+2020-12-03 09:44:47 5824 [Note] InnoDB: Shutdown completed; log sequence number 1721949
+2020-12-03 09:44:47 5824 [Note] Shutting down plugin 'BLACKHOLE'
+2020-12-03 09:44:47 5824 [Note] Shutting down plugin 'ARCHIVE'
+2020-12-03 09:44:47 5824 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-12-03 09:44:47 5824 [Note] Shutting down plugin 'MyISAM'
+2020-12-03 09:44:47 5824 [Note] Shutting down plugin 'MEMORY'
+2020-12-03 09:44:47 5824 [Note] Shutting down plugin 'CSV'
+2020-12-03 09:44:47 5824 [Note] Shutting down plugin 'sha256_password'
+2020-12-03 09:44:47 5824 [Note] Shutting down plugin 'mysql_old_password'
+2020-12-03 09:44:47 5824 [Note] Shutting down plugin 'mysql_native_password'
+2020-12-03 09:44:47 5824 [Note] Shutting down plugin 'binlog'
+2020-12-03 09:44:47 5824 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-12-03 09:51:38 7572 [Note] Plugin 'FEDERATED' is disabled.
+2020-12-03 09:51:38 7572 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-12-03 09:51:38 7572 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-12-03 09:51:38 7572 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-12-03 09:51:38 7572 [Note] InnoDB: Not using CPU crc32 instructions
+2020-12-03 09:51:38 7572 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-12-03 09:51:38 7572 [Note] InnoDB: Completed initialization of buffer pool
+2020-12-03 09:51:38 7572 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-12-03 09:51:39 7572 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-12-03 09:51:39 7572 [Note] InnoDB: Waiting for purge to start
+2020-12-03 09:51:39 7572 [Note] InnoDB: 5.6.13 started; log sequence number 1721949
+2020-12-03 09:51:39 7572 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-12-03 09:51:39 7572 [Note] IPv6 is available.
+2020-12-03 09:51:39 7572 [Note]   - '::' resolves to '::';
+2020-12-03 09:51:39 7572 [Note] Server socket created on IP: '::'.
+2020-12-03 09:51:39 7572 [ERROR] Can't start server: Bind on TCP/IP port: No such file or directory
+2020-12-03 09:51:39 7572 [ERROR] Do you already have another mysqld server running on port: 3307 ?
+2020-12-03 09:51:39 7572 [ERROR] Aborting
+
+2020-12-03 09:51:39 7572 [Note] Binlog end
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'partition'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_CMP'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'INNODB_TRX'
+2020-12-03 09:51:39 7572 [Note] Shutting down plugin 'InnoDB'
+2020-12-03 09:51:39 7572 [Note] InnoDB: FTS optimize thread exiting.
+2020-12-03 09:51:39 7572 [Note] InnoDB: Starting shutdown...
+2020-12-03 09:51:41 7572 [Note] InnoDB: Shutdown completed; log sequence number 1721959
+2020-12-03 09:51:41 7572 [Note] Shutting down plugin 'BLACKHOLE'
+2020-12-03 09:51:41 7572 [Note] Shutting down plugin 'ARCHIVE'
+2020-12-03 09:51:41 7572 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-12-03 09:51:41 7572 [Note] Shutting down plugin 'MyISAM'
+2020-12-03 09:51:41 7572 [Note] Shutting down plugin 'MEMORY'
+2020-12-03 09:51:41 7572 [Note] Shutting down plugin 'CSV'
+2020-12-03 09:51:41 7572 [Note] Shutting down plugin 'sha256_password'
+2020-12-03 09:51:41 7572 [Note] Shutting down plugin 'mysql_old_password'
+2020-12-03 09:51:41 7572 [Note] Shutting down plugin 'mysql_native_password'
+2020-12-03 09:51:41 7572 [Note] Shutting down plugin 'binlog'
+2020-12-03 09:51:41 7572 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2020-12-03 10:26:39 13084 [Note] Plugin 'FEDERATED' is disabled.
+2020-12-03 10:26:39 13084 [Note] InnoDB: The InnoDB memory heap is disabled
+2020-12-03 10:26:39 13084 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2020-12-03 10:26:39 13084 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2020-12-03 10:26:39 13084 [Note] InnoDB: Not using CPU crc32 instructions
+2020-12-03 10:26:39 13084 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2020-12-03 10:26:40 13084 [Note] InnoDB: Completed initialization of buffer pool
+2020-12-03 10:26:40 13084 [Note] InnoDB: Highest supported file format is Barracuda.
+2020-12-03 10:26:42 13084 [Note] InnoDB: 128 rollback segment(s) are active.
+2020-12-03 10:26:42 13084 [Note] InnoDB: Waiting for purge to start
+2020-12-03 10:26:42 13084 [Note] InnoDB: 5.6.13 started; log sequence number 1721959
+2020-12-03 10:26:42 13084 [Note] Server hostname (bind-address): '*'; port: 3307
+2020-12-03 10:26:42 13084 [Note] IPv6 is available.
+2020-12-03 10:26:42 13084 [Note]   - '::' resolves to '::';
+2020-12-03 10:26:42 13084 [Note] Server socket created on IP: '::'.
+2020-12-03 10:26:42 13084 [ERROR] Can't start server: Bind on TCP/IP port: No such file or directory
+2020-12-03 10:26:42 13084 [ERROR] Do you already have another mysqld server running on port: 3307 ?
+2020-12-03 10:26:42 13084 [ERROR] Aborting
+
+2020-12-03 10:26:42 13084 [Note] Binlog end
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'partition'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_METRICS'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_CMP'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_LOCKS'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'INNODB_TRX'
+2020-12-03 10:26:42 13084 [Note] Shutting down plugin 'InnoDB'
+2020-12-03 10:26:42 13084 [Note] InnoDB: FTS optimize thread exiting.
+2020-12-03 10:26:42 13084 [Note] InnoDB: Starting shutdown...
+2020-12-03 10:26:44 13084 [Note] InnoDB: Shutdown completed; log sequence number 1721969
+2020-12-03 10:26:44 13084 [Note] Shutting down plugin 'BLACKHOLE'
+2020-12-03 10:26:44 13084 [Note] Shutting down plugin 'ARCHIVE'
+2020-12-03 10:26:44 13084 [Note] Shutting down plugin 'MRG_MYISAM'
+2020-12-03 10:26:44 13084 [Note] Shutting down plugin 'MyISAM'
+2020-12-03 10:26:44 13084 [Note] Shutting down plugin 'MEMORY'
+2020-12-03 10:26:44 13084 [Note] Shutting down plugin 'CSV'
+2020-12-03 10:26:44 13084 [Note] Shutting down plugin 'sha256_password'
+2020-12-03 10:26:44 13084 [Note] Shutting down plugin 'mysql_old_password'
+2020-12-03 10:26:44 13084 [Note] Shutting down plugin 'mysql_native_password'
+2020-12-03 10:26:44 13084 [Note] Shutting down plugin 'binlog'
+2020-12-03 10:26:44 13084 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+
+2021-01-13 15:52:21 32508 [Note] Plugin 'FEDERATED' is disabled.
+2021-01-13 15:52:21 32508 [Note] InnoDB: The InnoDB memory heap is disabled
+2021-01-13 15:52:21 32508 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2021-01-13 15:52:21 32508 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2021-01-13 15:52:21 32508 [Note] InnoDB: Not using CPU crc32 instructions
+2021-01-13 15:52:21 32508 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2021-01-13 15:52:21 32508 [Note] InnoDB: Completed initialization of buffer pool
+2021-01-13 15:52:23 32508 [Note] InnoDB: Highest supported file format is Barracuda.
+2021-01-13 15:52:24 32508 [Note] InnoDB: 128 rollback segment(s) are active.
+2021-01-13 15:52:25 32508 [Note] InnoDB: Waiting for purge to start
+2021-01-13 15:52:25 32508 [Note] InnoDB: 5.6.13 started; log sequence number 1721969
+2021-01-13 15:52:25 32508 [Note] Server hostname (bind-address): '*'; port: 3307
+2021-01-13 15:52:25 32508 [Note] IPv6 is available.
+2021-01-13 15:52:25 32508 [Note]   - '::' resolves to '::';
+2021-01-13 15:52:25 32508 [Note] Server socket created on IP: '::'.
+2021-01-19 12:20:38 5808 [Note] Plugin 'FEDERATED' is disabled.
+2021-01-19 12:20:39 5808 [Note] InnoDB: The InnoDB memory heap is disabled
+2021-01-19 12:20:39 5808 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2021-01-19 12:20:39 5808 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2021-01-19 12:20:39 5808 [Note] InnoDB: Not using CPU crc32 instructions
+2021-01-19 12:20:39 5808 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2021-01-19 12:20:39 5808 [Note] InnoDB: Completed initialization of buffer pool
+2021-01-19 12:20:39 5808 [Note] InnoDB: Highest supported file format is Barracuda.
+2021-01-19 12:20:39 5808 [Note] InnoDB: The log sequence numbers 1721969 and 1721969 in ibdata files do not match the log sequence number 1721979 in the ib_logfiles!
+2021-01-19 12:20:39 5808 [Note] InnoDB: Database was not shutdown normally!
+2021-01-19 12:20:39 5808 [Note] InnoDB: Starting crash recovery.
+2021-01-19 12:20:39 5808 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2021-01-19 12:20:42 5808 [Note] InnoDB: Restoring possible half-written data pages 
+2021-01-19 12:20:42 5808 [Note] InnoDB: from the doublewrite buffer...
+2021-01-19 12:20:44 5808 [Note] InnoDB: 128 rollback segment(s) are active.
+2021-01-19 12:20:44 5808 [Note] InnoDB: Waiting for purge to start
+2021-01-19 12:20:44 5808 [Note] InnoDB: 5.6.13 started; log sequence number 1721979
+2021-01-19 12:20:44 5808 [Note] Server hostname (bind-address): '*'; port: 3307
+2021-01-19 12:20:44 5808 [Note] IPv6 is available.
+2021-01-19 12:20:44 5808 [Note]   - '::' resolves to '::';
+2021-01-19 12:20:44 5808 [Note] Server socket created on IP: '::'.
+2021-01-19 12:20:54 5808 [Note] Event Scheduler: Loaded 0 events
+2021-01-19 12:20:54 5808 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: ready for connections.
+Version: '5.6.13'  socket: ''  port: 3307  MySQL Community Server (GPL)
+2021-11-07 17:51:41 20476 [Note] Plugin 'FEDERATED' is disabled.
+2021-11-07 17:51:42 20476 [Note] InnoDB: The InnoDB memory heap is disabled
+2021-11-07 17:51:42 20476 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2021-11-07 17:51:42 20476 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2021-11-07 17:51:42 20476 [Note] InnoDB: Not using CPU crc32 instructions
+2021-11-07 17:51:42 20476 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2021-11-07 17:51:42 20476 [Note] InnoDB: Completed initialization of buffer pool
+2021-11-07 17:51:42 20476 [Note] InnoDB: Highest supported file format is Barracuda.
+2021-11-07 17:51:42 20476 [Note] InnoDB: The log sequence numbers 1721969 and 1721969 in ibdata files do not match the log sequence number 1722112 in the ib_logfiles!
+2021-11-07 17:51:42 20476 [Note] InnoDB: Database was not shutdown normally!
+2021-11-07 17:51:42 20476 [Note] InnoDB: Starting crash recovery.
+2021-11-07 17:51:42 20476 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2021-11-07 17:51:45 20476 [Note] InnoDB: Restoring possible half-written data pages 
+2021-11-07 17:51:45 20476 [Note] InnoDB: from the doublewrite buffer...
+2021-11-07 17:51:46 20476 [Note] InnoDB: 128 rollback segment(s) are active.
+2021-11-07 17:51:47 20476 [Note] InnoDB: Waiting for purge to start
+2021-11-07 17:51:47 20476 [Note] InnoDB: 5.6.13 started; log sequence number 1722112
+2021-11-07 17:51:47 20476 [Note] Server hostname (bind-address): '*'; port: 3307
+2021-11-07 17:51:47 20476 [Note] IPv6 is available.
+2021-11-07 17:51:47 20476 [Note]   - '::' resolves to '::';
+2021-11-07 17:51:47 20476 [Note] Server socket created on IP: '::'.
+2021-11-07 17:51:54 20476 [Note] Event Scheduler: Loaded 0 events
+2021-11-07 17:51:54 20476 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: ready for connections.
+Version: '5.6.13'  socket: ''  port: 3307  MySQL Community Server (GPL)
+2021-11-07 17:52:26 2236 [Note] Plugin 'FEDERATED' is disabled.
+2021-11-07 17:52:26 2236 [Note] InnoDB: The InnoDB memory heap is disabled
+2021-11-07 17:52:26 2236 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2021-11-07 17:52:26 2236 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2021-11-07 17:52:26 2236 [Note] InnoDB: Not using CPU crc32 instructions
+2021-11-07 17:52:26 2236 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2021-11-07 17:52:26 2236 [Note] InnoDB: Completed initialization of buffer pool
+2021-11-07 17:52:26 2236 [ERROR] InnoDB: D:\USBWebserver v8.6\mysql\data\ibdata1 can't be opened in read-write mode
+2021-11-07 17:52:26 2236 [ERROR] InnoDB: The system tablespace must be writable!
+2021-11-07 17:52:26 2236 [ERROR] Plugin 'InnoDB' init function returned error.
+2021-11-07 17:52:26 2236 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2021-11-07 17:52:26 2236 [ERROR] Unknown/unsupported storage engine: InnoDB
+2021-11-07 17:52:26 2236 [ERROR] Aborting
+
+2021-11-07 17:52:26 2236 [Note] Binlog end
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'partition'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_METRICS'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_CMP'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_LOCKS'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'INNODB_TRX'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'BLACKHOLE'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'ARCHIVE'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'MRG_MYISAM'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'MyISAM'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'MEMORY'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'CSV'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'sha256_password'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'mysql_old_password'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'mysql_native_password'
+2021-11-07 17:52:26 2236 [Note] Shutting down plugin 'binlog'
+2021-11-07 17:52:26 2236 [Note] D:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: Shutdown complete
+

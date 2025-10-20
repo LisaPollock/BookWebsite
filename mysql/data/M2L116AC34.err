@@ -1,0 +1,48 @@
+2021-12-09 09:39:22 2408 [Note] Plugin 'FEDERATED' is disabled.
+2021-12-09 09:39:23 2408 [Note] InnoDB: The InnoDB memory heap is disabled
+2021-12-09 09:39:23 2408 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2021-12-09 09:39:23 2408 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2021-12-09 09:39:23 2408 [Note] InnoDB: Not using CPU crc32 instructions
+2021-12-09 09:39:23 2408 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2021-12-09 09:39:24 2408 [Note] InnoDB: Completed initialization of buffer pool
+2021-12-09 09:39:25 2408 [Note] InnoDB: Highest supported file format is Barracuda.
+2021-12-09 09:39:25 2408 [Note] InnoDB: The log sequence numbers 1721969 and 1721969 in ibdata files do not match the log sequence number 1722222 in the ib_logfiles!
+2021-12-09 09:39:25 2408 [Note] InnoDB: Database was not shutdown normally!
+2021-12-09 09:39:25 2408 [Note] InnoDB: Starting crash recovery.
+2021-12-09 09:39:25 2408 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2021-12-09 09:39:28 2408 [Note] InnoDB: Restoring possible half-written data pages 
+2021-12-09 09:39:28 2408 [Note] InnoDB: from the doublewrite buffer...
+2021-12-09 09:39:36 2408 [Note] InnoDB: 128 rollback segment(s) are active.
+2021-12-09 09:39:36 2408 [Note] InnoDB: Waiting for purge to start
+2021-12-09 09:39:37 2408 [Note] InnoDB: 5.6.13 started; log sequence number 1722222
+2021-12-09 09:39:37 2408 [Note] Server hostname (bind-address): '*'; port: 3307
+2021-12-09 09:39:37 2408 [Note] IPv6 is available.
+2021-12-09 09:39:37 2408 [Note]   - '::' resolves to '::';
+2021-12-09 09:39:37 2408 [Note] Server socket created on IP: '::'.
+2021-12-09 09:39:43 2408 [Note] Event Scheduler: Loaded 0 events
+2021-12-09 09:39:43 2408 [Note] E:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: ready for connections.
+Version: '5.6.13'  socket: ''  port: 3307  MySQL Community Server (GPL)
+2021-12-09 10:15:16 15944 [Note] Plugin 'FEDERATED' is disabled.
+2021-12-09 10:15:16 15944 [Note] InnoDB: The InnoDB memory heap is disabled
+2021-12-09 10:15:16 15944 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2021-12-09 10:15:16 15944 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2021-12-09 10:15:16 15944 [Note] InnoDB: Not using CPU crc32 instructions
+2021-12-09 10:15:16 15944 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2021-12-09 10:15:16 15944 [Note] InnoDB: Completed initialization of buffer pool
+2021-12-09 10:15:16 15944 [Note] InnoDB: Highest supported file format is Barracuda.
+2021-12-09 10:15:16 15944 [Note] InnoDB: The log sequence numbers 1721969 and 1721969 in ibdata files do not match the log sequence number 1722232 in the ib_logfiles!
+2021-12-09 10:15:16 15944 [Note] InnoDB: Database was not shutdown normally!
+2021-12-09 10:15:16 15944 [Note] InnoDB: Starting crash recovery.
+2021-12-09 10:15:16 15944 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2021-12-09 10:15:16 15944 [Note] InnoDB: Restoring possible half-written data pages 
+2021-12-09 10:15:16 15944 [Note] InnoDB: from the doublewrite buffer...
+2021-12-09 10:15:21 15944 [Note] InnoDB: 128 rollback segment(s) are active.
+2021-12-09 10:15:21 15944 [Note] InnoDB: Waiting for purge to start
+2021-12-09 10:15:21 15944 [Note] InnoDB: 5.6.13 started; log sequence number 1722232
+2021-12-09 10:15:21 15944 [Note] Server hostname (bind-address): '*'; port: 3307
+2021-12-09 10:15:21 15944 [Note] IPv6 is available.
+2021-12-09 10:15:21 15944 [Note]   - '::' resolves to '::';
+2021-12-09 10:15:21 15944 [Note] Server socket created on IP: '::'.
+2021-12-09 10:15:22 15944 [Note] Event Scheduler: Loaded 0 events
+2021-12-09 10:15:22 15944 [Note] E:\USBWebserver v8.6/mysql/bin/mysqld_usbwv8.exe: ready for connections.
+Version: '5.6.13'  socket: ''  port: 3307  MySQL Community Server (GPL)
